@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berlin House — Meal plan, macros and shopping list</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div>
+        <h1>Berlin House: Meal plan, macros and shopping list</h1>
+        <p class="subtitle">29 December – 4 January • 70 servings (60 people on the calendar + buffer) • Every quantity cross-checked against the shopping table</p>
+      </div>
+      <div class="actions">
+        <span class="lang"><a href="index.html">UA</a><a href="en.html" aria-current="true">EN</a></span>
+        <button class="btn btn-outline" onclick="toggleAll(true)">Expand all</button>
+        <button class="btn btn-outline" onclick="toggleAll(false)">Collapse all</button>
+        <button class="btn" onclick="window.print()">Save as PDF / Print</button>
+      </div>
+    </div>
+
+    <div class="intro-banner">
+      <strong>How the catering works:</strong> roughly <strong>80% of the food is vegan</strong> (~55 servings where a meal is split, or all 70 servings for shared dishes), and <strong>20% is non-vegan</strong> (~15–18 servings, kept on a separate shopping list). Every day has 2 hot meals plus a snack table and coffee bar, so everyone easily reaches ~2,000–2,100 kcal.
+    </div>
+
+    <!-- KPI -->
+    <div class="grid">
+      <div class="kpi">
+        <div class="kpi-label">Calorie target</div>
+        <div class="kpi-value">~2,050 kcal</div>
+        <div class="kpi-sub">2 meals + porridge + snacks</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Protein per day</div>
+        <div class="kpi-value">~85 – 90 g</div>
+        <div class="kpi-sub">34–42 g per main meal</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Vegan + snacks + coffee</div>
+        <div class="kpi-value">~€1,968</div>
+        <div class="kpi-sub">estimated German wholesale</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Non-vegan (20%)</div>
+        <div class="kpi-value">~€155</div>
+        <div class="kpi-sub">Grand total: ~€2,123</div>
+      </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="card">
+      <h2>Macronutrient balance (daily average) and budget split</h2>
+      <div class="two-col">
+        <div class="chart-wrap">
+          <svg width="165" height="165" viewBox="0 0 42 42" role="img" aria-label="Macronutrient chart">
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#e6e0d4" stroke-width="6"></circle>
+            <!-- Protein 18% -->
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#2f8f5b" stroke-width="6" stroke-dasharray="18 82" stroke-dashoffset="25"></circle>
+            <!-- Fat 29% -->
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#c4862c" stroke-width="6" stroke-dasharray="29 71" stroke-dashoffset="7"></circle>
+            <!-- Carbs 53% -->
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#3f6cb0" stroke-width="6" stroke-dasharray="53 47" stroke-dashoffset="-22"></circle>
+            <text x="21" y="20.5" text-anchor="middle" font-size="4.8" font-weight="700" fill="#16181b">2,050</text>
+            <text x="21" y="24.5" text-anchor="middle" font-size="2.7" fill="#6c7078">kcal / day</text>
+          </svg>
+          <ul class="legend">
+            <li><span class="dot" style="background: var(--protein);"></span><strong>Protein: 18%</strong> (~88 g / 352 kcal)</li>
+            <li><span class="dot" style="background: var(--fat);"></span><strong>Fat: 29%</strong> (~66 g / 594 kcal)</li>
+            <li><span class="dot" style="background: var(--carbs);"></span><strong>Carbs: 53%</strong> (~271 g / 1,084 kcal)</li>
+          </ul>
+        </div>
+        <div>
+          <strong style="font-size: 14px;">Total budget split (~€2,123)</strong>
+          <div class="bar-track">
+            <div class="bar-veg" style="width: 93%;"></div>
+            <div class="bar-nonveg" style="width: 7%;"></div>
+          </div>
+          <ul class="legend">
+            <li><span class="dot" style="background: var(--protein);"></span>Vegan base + snacks + coffee bar: <strong>~€1,968 (93%)</strong></li>
+            <li><span class="dot" style="background: var(--nonveg);"></span>Non-vegan products (20% of servings): <strong>~€155 (7%)</strong></li>
+          </ul>
+          <p class="footnote">After cutting back the Violife cheese and butter at breakfast, fat settled at a comfortable 29%. Estimated cost: ~€5.40–5.90 per person per day.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Menu by Day -->
+    <div class="card">
+      <h2>Menu by day: exact quantities per shift (click a dish)</h2>
+
+      <!-- Daily Snack Bar -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Every day: snack table and coffee bar (shared, all 70 servings)</span>
+          <span class="day-totals">Adds per day: ~15 g protein • ~680 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Banana bread (for 5 days), bread with hummus, fruit, coffee and tea</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 15 g</span>
+              <span class="pill pill-f">Fat: 22 g</span>
+              <span class="pill pill-c">Carbs: 106 g</span>
+              <span class="pill pill-k">~680 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Baked once for the whole stay (5 large trays of banana bread, ~250 pieces)</h4>
+                <ul>
+                  <li>Very ripe bananas — 11 kg</li>
+                  <li>Wheat flour — 6 kg, Sugar — 2 kg</li>
+                  <li>Vegetable oil — 1.5 L, Soy/oat milk — 2.5 L</li>
+                  <li>Walnuts or vegan chocolate chips — 1.5 kg</li>
+                  <li>Baking powder (150 g), baking soda (50 g), cinnamon, baking paper</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4>Laid out on the table daily (× 5 days)</h4>
+                <ul>
+                  <li>Wholegrain / rye bread — 4 kg per day (~5 loaves)</li>
+                  <li>Hummus — 2 kg per day</li>
+                  <li>Apples (4 kg) + mandarins (3 kg) = 7 kg per day</li>
+                  <li>Coffee (~0.8 kg/day), tea, Barista oat milk (~7 L/day)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 1 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 1 • 29 December (Mon) — Arrival day (no breakfast)</span>
+          <span class="day-totals">Dinner + snacks: ~54 g protein • ~1,360 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Buckwheat + soy meat with Beyond Meat sauce | Crab salad (20%)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 39 g</span>
+              <span class="pill pill-f">Fat: 20 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~680 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan part (~55 servings / 80%)</h4>
+                <ul>
+                  <li>Dry buckwheat — 5.5 kg</li>
+                  <li>Dry soy chunks — 3.6 kg</li>
+                  <li>Beyond Meat (as sauce, 1 patty per 300 g dry soy) — 12 patties (6 packs)</li>
+                  <li>Onion — 2.5 kg, Carrot — 2.0 kg, Garlic — 0.3 kg</li>
+                  <li>Soy sauce — 1.0 L, Oil — 0.8 L, vegetable stock, paprika</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part (~15–18 servings / 20%): Crab salad</h4>
+                <ul>
+                  <li>Crab sticks (surimi) — 2.0 kg</li>
+                  <li>Canned sweetcorn — 1.5 kg</li>
+                  <li>Eggs — 20 pcs, Classic mayonnaise — 1.0 kg</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 2 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 2 • 30 December (Tue)</span>
+          <span class="day-totals">Per day (with snacks and porridge): ~88 g protein • ~2,060 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Breakfast: Tofu scramble + chia pudding + porridge | Syrnyky (20% <span class="badge badge-warn">to be confirmed</span>)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 37 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~740 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan part (~55 servings of scramble + chia and porridge for all 70)</h4>
+                <ul>
+                  <li>Tofu — 7.0 kg (3.5 kg plain + 3.5 kg smoked)</li>
+                  <li>Canned beans — 3 large tins (2.5 kg each)</li>
+                  <li>Violife feta — 0.6 kg (just for flavour), Violife butter — 0.6 kg</li>
+                  <li>Chia — 1.5 kg, Soy milk — 10 L, Syrup — 0.6 kg</li>
+                  <li>Oats — 2.0 kg, Frozen berries — 2.0 kg, Bananas — 3.0 kg</li>
+                  <li>Onion — 1.0 kg, kala namak (100 g), umami seasoning (100 g), turmeric (40 g)</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part (~15–18 servings / ~50 pcs, oven-baked): Syrnyky (quark pancakes)</h4>
+                <ul>
+                  <li>Quark / Schichtkäse — 4.0 kg</li>
+                  <li>Eggs — 10 pcs, Sour cream to serve — 1.0 kg</li>
+                  <li>Flour/semolina (~0.5 kg) and sugar (~0.4 kg) — from the shared pantry</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Vegan bibimbap (one shared dish, all 70 servings)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 36 g</span>
+              <span class="pill pill-f">Fat: 18 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~640 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li>Rice (short grain or jasmine) — 6.0 kg (+ 3 kg in reserve)</li>
+                  <li>Dry soy chunks — 4.2 kg</li>
+                  <li>Beyond Meat (as sauce, 1 patty per 300 g dry) — 14 patties (7 packs)</li>
+                  <li>Carrot — 4.5 kg, White cabbage — 5.0 kg, Onion — 2.0 kg</li>
+                  <li>Soy sauce — 1.5 L, Oil — 1.0 L, Garlic — 0.4 kg, vinegar, spices</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish tonight — everyone eats the vegan bibimbap.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 3 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 3 • 31 December (Wed) — New Year's Eve</span>
+          <span class="day-totals">Per day (with snacks and porridge): ~90 g protein • ~2,165 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Breakfast: Tofu scramble + beans + chia pudding + porridge (shared, all 70)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 37 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~740 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li>Tofu — 8.0 kg (4.0 kg plain + 4.0 kg smoked)</li>
+                  <li>Canned beans — 3 large tins (2.5 kg each)</li>
+                  <li>Violife feta — 0.6 kg, Violife butter — 0.6 kg</li>
+                  <li>Chia — 1.5 kg, Soy milk — 10 L, Syrup — 0.6 kg</li>
+                  <li>Oats — 2.0 kg, Berries — 2.0 kg, Bananas — 3.0 kg, Onion — 1.0 kg</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish at breakfast.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Vegan borscht + vegan khinkali (~275 pcs) | Meat khinkali (~80 pcs) + sour cream</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 38 g</span>
+              <span class="pill pill-f">Fat: 17 g</span>
+              <span class="pill pill-c">Carbs: 110 g</span>
+              <span class="pill pill-k">~745 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan borscht (70 servings) + vegan khinkali (~55 servings / ~275 pcs)</h4>
+                <ul>
+                  <li><strong>Borscht (for everyone):</strong> Potatoes (10.0 kg), Beetroot (7.0 kg), Cabbage (7.0 kg), Carrot (3.0 kg), Onion (2.0 kg), Canned beans (5 large tins), Tomato paste (2.0 kg), garlic, vinegar, paprika</li>
+                  <li><strong>Vegan khinkali dough:</strong> Flour (7.5 kg), water, salt</li>
+                  <li><strong>Vegan khinkali filling:</strong> Dry soy mince (3.0 kg), Beyond Meat (10 patties / 5 packs), Oyster mushrooms (3.0 kg), Onion (2.5 kg), soy sauce (1.0 L), coriander, cumin</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part (~15–18 servings / ~80 khinkali)</h4>
+                <ul>
+                  <li><strong>Meat khinkali dough:</strong> Flour (2.5 kg out of the shared 10 kg)</li>
+                  <li><strong>Filling:</strong> Beef/pork mince (3.5 kg), Onion (0.8 kg from the shared stock), coriander, cumin</li>
+                  <li><strong>With the borscht:</strong> Sour cream — 1.5 kg</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 4 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 4 • 1 January (Thu) — Late breakfast (brunch) + dinner</span>
+          <span class="day-totals">Per day (with snacks and porridge): ~76 g protein • ~1,975 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Brunch: Tofu scramble + chia pudding + porridge (+ yesterday's borscht)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 37 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~740 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li>Tofu — 8.0 kg (4.0 kg plain + 4.0 kg smoked)</li>
+                  <li>Canned beans — 3 tins, Violife feta — 0.6 kg, butter — 0.6 kg</li>
+                  <li>Chia — 1.5 kg, Soy milk — 10 L, Syrup — 0.6 kg, Oats — 2.0 kg, Berries — 2.0 kg, Bananas — 3.0 kg, Onion — 1.0 kg</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish at breakfast.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Vegan «Shuba» + roasted cauliflower | Classic «Shuba» (20%)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 24 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 52 g</span>
+              <span class="pill pill-k">~555 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan part (~55 servings of «Shuba» + cauliflower for all 70)</h4>
+                <ul>
+                  <li>Tofu — 5.5 kg (2.5 kg plain + 3.0 kg smoked), Nori sheets — 4 packs, Soy sauce — 0.5 L</li>
+                  <li>Vegetables for the vegan Shuba: Potatoes (4.5 kg), Beetroot (5.0 kg), Carrot (2.2 kg), Onion (0.9 kg)</li>
+                  <li>Vegan mayonnaise — 4.5 kg, Olives (2 jars), spring onion (4 bunches), dill (1 bunch), parsley (1 bunch)</li>
+                  <li>Cauliflower (for everyone) — 15.0 kg, oil, garlic, paprika</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part (~15–18 servings / 20%): Classic «Shuba»</h4>
+                <ul>
+                  <li>Herring fillet (Matjes / Hering) — 1.5 kg (with buffer)</li>
+                  <li>Eggs — 10 pcs, Classic mayonnaise — 1.0 kg</li>
+                  <li>Vegetables (from the shared pot): Potatoes (1.5 kg), Beetroot (1.5 kg), Carrot (0.8 kg), Onion (0.3 kg)</li>
+                  <li>Garnish (shared): Olives (1 jar), spring onion (2 bunches), dill (1 bunch), parsley (1 bunch)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 5 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 5 • 2 January (Fri)</span>
+          <span class="day-totals">Per day (with snacks and porridge): ~94 g protein • ~2,080 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Breakfast: Tofu scramble + beans + chia pudding + porridge (shared, all 70)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 37 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~740 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li>Tofu — 8.0 kg (4.0 kg plain + 4.0 kg smoked)</li>
+                  <li>Canned beans — 3 tins, Violife feta — 0.6 kg, butter — 0.6 kg</li>
+                  <li>Chia — 1.5 kg, Soy milk — 10 L, Syrup — 0.6 kg, Oats — 2.0 kg, Berries — 2.0 kg, Bananas — 3.0 kg, Onion — 1.0 kg</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish at breakfast.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Lentil soup + mashed potatoes with seitan (one shared dish, all 70)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 42 g</span>
+              <span class="pill pill-f">Fat: 16 g</span>
+              <span class="pill pill-c">Carbs: 88 g</span>
+              <span class="pill pill-k">~660 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li><strong>Lentil soup:</strong> Red lentils (7.0 kg), Tomato paste (2.0 kg), Carrot (2.5 kg), Onion (1.5 kg), stock, garlic, cumin</li>
+                  <li><strong>Mash and seitan:</strong> Potatoes (18.0 kg), Violife butter (2.0 kg), Soy milk (5.0 L), Ready-made seitan (9.0 kg), Onion (1.0 kg), soy sauce (0.5 L)</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish tonight.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Day 6 -->
+      <div class="day-block">
+        <div class="day-header">
+          <span>Day 6 • 3 January (Sat)</span>
+          <span class="day-totals">Per day (with snacks and porridge): ~86 g protein • ~2,040 kcal</span>
+        </div>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Breakfast: Tofu scramble + beans + chia pudding + porridge (shared, all 70)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 37 g</span>
+              <span class="pill pill-f">Fat: 28 g</span>
+              <span class="pill pill-c">Carbs: 82 g</span>
+              <span class="pill pill-k">~740 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Vegan base (70 servings / 100% shared)</h4>
+                <ul>
+                  <li>Tofu — 8.0 kg (4.0 kg plain + 4.0 kg smoked)</li>
+                  <li>Canned beans — 3 tins, Violife feta — 0.6 kg, butter — 0.6 kg</li>
+                  <li>Chia — 1.5 kg, Soy milk — 10 L, Syrup — 0.6 kg, Oats — 2.0 kg, Berries — 2.0 kg, Bananas — 3.0 kg, Onion — 1.0 kg</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part</h4>
+                <p class="shared-note">No separate non-vegan dish at breakfast.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="meal">
+          <summary>
+            <div class="meal-title"><span class="chevron">▶</span> Dinner: Mushroom soup (all 70) + vegan bolognese (80%) | Meat / bacalhau (20%)</div>
+            <div class="macro-pills">
+              <span class="pill pill-p">Protein: 34 g</span>
+              <span class="pill pill-f">Fat: 19 g</span>
+              <span class="pill pill-c">Carbs: 78 g</span>
+              <span class="pill pill-k">~620 kcal</span>
+            </div>
+          </summary>
+          <div class="meal-body">
+            <div class="ing-grid">
+              <div class="ing-col">
+                <h4>Mushroom soup (70 servings) + vegan bolognese (~55 servings)</h4>
+                <ul>
+                  <li><strong>Mushroom soup:</strong> Frozen wild mushroom mix (10.0 kg), Potatoes (8.0 kg), Oat cooking cream (6.0 L), Tofu to serve (3.5 kg: 1.0 kg plain + 2.5 kg smoked), Onion (1.5 kg), stock</li>
+                  <li><strong>Vegan bolognese:</strong> Pasta (5.5 kg), Dry soy mince (3.0 kg), Beyond Meat (10 patties / 5 packs), Tomato paste (0.7 kg), Onion (0.7 kg), garlic, herbs</li>
+                </ul>
+              </div>
+              <div class="ing-col">
+                <h4 class="nonveg-title">Non-vegan part (~15–18 servings / 20%)</h4>
+                <ul>
+                  <li>Beef mince (~3.0 kg) <em>or</em> cod / bacalhau (~3.0 kg)</li>
+                  <li>Parmesan / Grana Padano — 0.5 kg</li>
+                  <li>Pasta (1.5 kg out of the shared 7 kg), Tomato paste (0.3 kg), Onion (0.3 kg)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Critical Notes -->
+    <div class="card">
+      <h2>Key notes for the kitchen teams</h2>
+      <div class="notes-grid">
+        <div class="note-box">
+          <strong>1. Tofu 50/50, Violife in moderation</strong>
+          For the morning scramble, mix plain and smoked tofu 50/50 — that alone gives a rich flavour. Violife feta goes in sparingly (0.6 kg per morning), purely as an accent.
+        </div>
+        <div class="note-box">
+          <strong>2. Beyond Meat as a flavour base</strong>
+          Added to dishes with dry soy meat (Days 1, 2, 3, 6) at 1 patty per 300 g of dry soy. In total: 46 patties (23 packs of 2) or wholesale Beyond Mince.
+        </div>
+        <div class="note-box">
+          <strong>3. Banana bread for 5 days</strong>
+          Baked once on 5 large trays lined with baking paper (~250 portions). Store sliced under cling film on the coffee bar. The bananas have to be as ripe as possible.
+        </div>
+        <div class="note-box">
+          <strong>4. Canned beans only</strong>
+          No dry beans, no soaking, no boiling. Buy the large 2.5 kg wholesale tins — open, rinse, add to the borscht or the tofu scramble.
+        </div>
+        <div class="note-box">
+          <strong>5. Khinkali on 31 December (~350 pcs)</strong>
+          A single team of 5 physically cannot fold 350 khinkali and cook the borscht. Run a shared folding session at 13:00–14:00 for 15–20 volunteers.
+        </div>
+        <div class="note-box">
+          <strong>6. Storage in the summer kitchen (winter)</strong>
+          Vacuum-packed tofu (48 kg), soy milk and vegetables can sit in the cool summer kitchen by the window. Just keep the temperature above 0 °C so the tofu doesn't freeze.
+        </div>
+        <div class="note-box" style="grid-column: 1 / -1; border-left-color: #c4862c;">
+          <strong>7. For comparison: what would a 100% non-vegan menu cost?</strong>
+          At estimated German wholesale prices, a 100% non-vegan version of this same menu (coffee bar and snacks included) would run <strong>~€2,350 – 2,600</strong>, i.e. ~€230–480 more than our 80/20 plan. Cheaper breakfasts with eggs and regular dairy don't make up for buying ~45–50 kg of meat and fish for 6 dinners.
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Impact Stats (Collapsed by default) -->
+    <details class="card" style="padding: 14px 20px; border-style: dashed; border-color: #cfdfd5; background: #f6f9f6;">
+      <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: #5a5f66;">
+        <span><strong style="color: #1d6f4b;">By the way:</strong> the rough environmental effect of our 80% vegan menu</span>
+        <span style="font-size: 12px; color: #6c7078;">Expand ▾</span>
+      </summary>
+      <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #e6e0d4;">
+        <div class="grid" style="margin-bottom: 10px;">
+          <div class="kpi" style="background: #fffdfa;">
+            <div class="kpi-label">Water saved</div>
+            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~1M litres</div>
+            <div class="kpi-sub">~900k – 1.1M L (~5,500 bathtubs)</div>
+          </div>
+          <div class="kpi" style="background: #fffdfa;">
+            <div class="kpi-label">CO₂ avoided</div>
+            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~2.0 t</div>
+            <div class="kpi-sub">~1.8–2.2 t (~11,000 km by car)</div>
+          </div>
+          <div class="kpi" style="background: #fffdfa;">
+            <div class="kpi-label">Land spared</div>
+            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~850 m²</div>
+            <div class="kpi-sub">farmland used for feed</div>
+          </div>
+          <div class="kpi" style="background: #fffdfa;">
+            <div class="kpi-label">Lives spared</div>
+            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~150 – 250</div>
+            <div class="kpi-sub">fish, poultry and ~1,000 eggs</div>
+          </div>
+        </div>
+        <p class="footnote" style="margin: 0;">*Rough estimate based on ~300 vegan person-days over the stay (replacing ~40–45 kg of meat and fish plus dairy with plant-based alternatives, using average environmental impact models).</p>
+      </div>
+    </details>
+
+    <!-- Vegan Shopping List -->
+    <div class="card page-break">
+      <h2>Shopping list (Part 1): Vegan base + snacks + coffee bar</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Exact breakdown by day</th>
+            <th class="num">Quantity</th>
+            <th class="num">Price (wholesale)</th>
+            <th class="num">Total (€)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cat-row"><td colspan="5">Breakfasts (5 days: Days 2–6)</td></tr>
+          <tr><td>Firm plain tofu (Natur)</td><td>Breakfasts (19.5 kg) + Shuba (2.5 kg) + Mushroom soup (1.0 kg)</td><td class="num">23 kg</td><td class="num">~€6.50/kg</td><td class="num">€150</td></tr>
+          <tr><td>Smoked tofu (Räuchertofu)</td><td>Breakfasts (19.5 kg) + Shuba (3.0 kg) + Mushroom soup (2.5 kg)</td><td class="num">25 kg</td><td class="num">~€7.50/kg</td><td class="num">€188</td></tr>
+          <tr><td>Canned beans (large 2.5 kg tins)</td><td>Breakfasts (3 tins × 5 days = 15) + Borscht (5 tins)</td><td class="num">20 tins</td><td class="num">~€4.00 each</td><td class="num">€80</td></tr>
+          <tr><td>Rolled oats (Haferflocken)</td><td>Extra breakfast option: 2.0 kg/day × 5 days</td><td class="num">10 kg</td><td class="num">~€1.50/kg</td><td class="num">€15</td></tr>
+          <tr><td>Chia seeds</td><td>Chia pudding: 1.5 kg/day × 5 days</td><td class="num">7.5 kg</td><td class="num">~€6.00/kg</td><td class="num">€45</td></tr>
+          <tr><td>Soy milk (unsweetened)</td><td>Chia pudding (10 L × 5 days = 50 L) + mash on Day 5 (5 L)</td><td class="num">55 L</td><td class="num">~€1.25/L</td><td class="num">€69</td></tr>
+          <tr><td>Agave syrup or sugar</td><td>Chia pudding and porridge: 0.6 kg/day × 5 days</td><td class="num">3 kg</td><td class="num">~€5.00/kg</td><td class="num">€15</td></tr>
+          <tr><td>Violife Greek White (vegan feta, 1 kg blocks)</td><td>Tofu scramble (sparingly, for flavour): 0.6 kg/day × 5 days</td><td class="num">3 kg</td><td class="num">~€13.00/kg</td><td class="num">€39</td></tr>
+          <tr><td>Violife butter (Vioblock)</td><td>Breakfasts (0.6 kg × 5 days = 3 kg) + mash on Day 5 (2 kg)</td><td class="num">5 kg</td><td class="num">~€9.00/kg</td><td class="num">€45</td></tr>
+
+          <tr class="cat-row"><td colspan="5">Snack table, banana bread and coffee bar</td></tr>
+          <tr><td>Coffee beans/ground (4 kg) + tea (~350 bags)</td><td>Coffee bar for all 5–6 days</td><td class="num">set</td><td class="num">—</td><td class="num">€85</td></tr>
+          <tr><td>Barista oat milk</td><td>For coffee at the bar (~7 L/day × 5 days)</td><td class="num">35 L</td><td class="num">~€1.70/L</td><td class="num">€60</td></tr>
+          <tr><td>Bananas</td><td>Breakfast/snacks (3 kg × 5 days = 15 kg) + banana bread (11 kg)</td><td class="num">26 kg</td><td class="num">~€1.50/kg</td><td class="num">€39</td></tr>
+          <tr><td>Banana bread ingredients (flour 6 kg, sugar 2 kg, oil 1.5 L, milk 2.5 L, nuts/chocolate 1.5 kg, baking powder, cinnamon)</td><td>Baked once on 5 large trays (~250 portions for the coffee bar)</td><td class="num">set</td><td class="num">—</td><td class="num">€35</td></tr>
+          <tr><td>Wholegrain or rye bread</td><td>Snacks: 4 kg/day × 5 days (~26 loaves)</td><td class="num">20 kg</td><td class="num">~€2.50/loaf</td><td class="num">€65</td></tr>
+          <tr><td>Hummus (1 kg tubs)</td><td>With bread: 2 kg/day × 5 days</td><td class="num">10 kg</td><td class="num">~€5.50/kg</td><td class="num">€55</td></tr>
+          <tr><td>Apples (20 kg) + mandarins (15 kg)</td><td>Fruit on the table: 7 kg/day × 5 days</td><td class="num">35 kg</td><td class="num">~€2.00/kg</td><td class="num">€70</td></tr>
+          <tr><td>Frozen berries (mix or raspberry)</td><td>Topping for chia pudding and porridge: 2 kg/day × 5 days</td><td class="num">10 kg</td><td class="num">~€4.00/kg</td><td class="num">€40</td></tr>
+
+          <tr class="cat-row"><td colspan="5">Protein for lunches / dinners</td></tr>
+          <tr><td>Dry soy chunks / soy mince</td><td>Day 1 (3.6 kg) + Day 2 (4.2 kg) + Day 3 (3.0 kg) + Day 6 (3.0 kg) = 13.8 kg</td><td class="num">14 kg</td><td class="num">~€8.50/kg</td><td class="num">€119</td></tr>
+          <tr><td>Beyond Meat patties (2 per pack)</td><td>1 patty per 300 g dry: D1 (12) + D2 (14) + D3 (10) + D6 (10) = 46 pcs</td><td class="num">23 packs (46 pcs)</td><td class="num">~€4.50/pack</td><td class="num">€104</td></tr>
+          <tr><td>Seitan (ready-made)</td><td>Day 5: served with mashed potatoes</td><td class="num">9 kg</td><td class="num">~€9.50/kg</td><td class="num">€86</td></tr>
+          <tr><td>Red lentils</td><td>Day 5: lentil soup</td><td class="num">7 kg</td><td class="num">~€2.80/kg</td><td class="num">€20</td></tr>
+
+          <tr class="cat-row"><td colspan="5">Mushrooms, vegetables and herbs (shared: vegan + non-vegan)</td></tr>
+          <tr><td>Frozen wild mushroom mix (Waldpilzmischung)</td><td>Day 6: mushroom soup (already washed and sliced)</td><td class="num">10 kg</td><td class="num">~€7.00/kg</td><td class="num">€70</td></tr>
+          <tr><td>Fresh oyster mushrooms (Austernpilze)</td><td>Day 3: filling for the vegan khinkali</td><td class="num">3 kg</td><td class="num">~€8.00/kg</td><td class="num">€24</td></tr>
+          <tr><td>Potatoes</td><td>D3 borscht (10) + D4 Shuba (6) + D5 mash (18) + D6 soup (8)</td><td class="num">42 kg</td><td class="num">~€1.10/kg</td><td class="num">€46</td></tr>
+          <tr><td>Beetroot</td><td>D3 borscht (7.0 kg) + D4 both «Shubas» (6.5 kg)</td><td class="num">14 kg</td><td class="num">~€1.40/kg</td><td class="num">€20</td></tr>
+          <tr><td>Carrots</td><td>D1 (2) + D2 (4.5) + D3 (3) + D4 Shubas (3) + D5 (2.5)</td><td class="num">15 kg</td><td class="num">~€1.20/kg</td><td class="num">€18</td></tr>
+          <tr><td>Onions</td><td>Breakfasts (5) + D1 (2.5) + D2 (2) + D3 (5.3) + D4 (1.2) + D5 (2.5) + D6 (2.5)</td><td class="num">21 kg</td><td class="num">~€1.20/kg</td><td class="num">€25</td></tr>
+          <tr><td>White cabbage</td><td>Day 2 bibimbap (5 kg) + Day 3 borscht (7 kg)</td><td class="num">12 kg</td><td class="num">~€1.20/kg</td><td class="num">€14</td></tr>
+          <tr><td>Cauliflower</td><td>Day 4: roasted cauliflower</td><td class="num">15 kg</td><td class="num">~€2.30/kg</td><td class="num">€35</td></tr>
+          <tr><td>Fresh garlic</td><td>For all hot dishes</td><td class="num">2 kg</td><td class="num">~€5.00/kg</td><td class="num">€10</td></tr>
+          <tr><td>Spring onion (6 bunches) + dill (2 bunches) + parsley (2 bunches)</td><td>Day 4: for both «Shubas» (vegan and classic)</td><td class="num">set</td><td class="num">—</td><td class="num">€11</td></tr>
+
+          <tr class="cat-row"><td colspan="5">Grains, pasta, sauces, spices and consumables</td></tr>
+          <tr><td>Buckwheat</td><td>Day 1: side for the soy meat</td><td class="num">5.5 kg</td><td class="num">~€3.00/kg</td><td class="num">€17</td></tr>
+          <tr><td>Rice, short grain or jasmine</td><td>Day 2 bibimbap (6 kg) + 3 kg reserve as an extra side</td><td class="num">9 kg</td><td class="num">~€2.50/kg</td><td class="num">€23</td></tr>
+          <tr><td>Pasta (spaghetti / penne)</td><td>Day 6 bolognese (5.5 kg vegan + 1.5 kg non-vegan) + 3 kg reserve</td><td class="num">10 kg</td><td class="num">~€2.00/kg</td><td class="num">€20</td></tr>
+          <tr><td>Wheat flour</td><td>Day 3 khinkali dough (7.5 kg vegan + 2.5 kg meat)</td><td class="num">10 kg</td><td class="num">~€1.00/kg</td><td class="num">€10</td></tr>
+          <tr><td>Oat cooking cream (Hafer-Cooking)</td><td>Day 6: base for the mushroom soup</td><td class="num">6 L</td><td class="num">~€2.80/L</td><td class="num">€17</td></tr>
+          <tr><td>Vegan mayonnaise (4.5 kg) + nori sheets (4 packs) + pitted olives (3 jars)</td><td>Day 4: vegan «Shuba» + olives to garnish both «Shubas»</td><td class="num">set</td><td class="num">—</td><td class="num">€45</td></tr>
+          <tr><td>Tomato paste (5 kg) + soy sauce (5 L)</td><td>Borscht, bolognese, soups, khinkali, bibimbap, breakfasts</td><td class="num">set</td><td class="num">—</td><td class="num">€35</td></tr>
+          <tr><td>Vegetable oil (5 L) + vegetable stock (1.5 kg)</td><td>Frying, dressings, soups, rehydrating the soy meat</td><td class="num">set</td><td class="num">—</td><td class="num">€34</td></tr>
+          <tr><td>Spices (tofu umami 0.5 kg, kala namak 0.5 kg, turmeric 0.2 kg, cumin, paprika, salt 2 kg, pepper, vinegar, coriander)</td><td>For all dishes</td><td class="num">set</td><td class="num">—</td><td class="num">€50</td></tr>
+          <tr><td>Kitchen consumables (baking paper 3 rolls, cling film/foil, 120 L bin bags)</td><td>Baking the banana bread and cauliflower, storage</td><td class="num">set</td><td class="num">—</td><td class="num">€20</td></tr>
+
+          <tr class="subtotal-row">
+            <td colspan="4">SUBTOTAL: Vegan base + snack table + coffee bar (estimate)</td>
+            <td class="num">~€1,968</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Non-Vegan Shopping List -->
+    <div class="card">
+      <h2>Shopping list (Part 2): Non-vegan products (20% / ~15–18 servings) <span class="badge badge-red">Separate receipt</span></h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>For which dish</th>
+            <th class="num">Quantity</th>
+            <th class="num">Price (wholesale)</th>
+            <th class="num">Total (€)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="nonveg-cat"><td colspan="5">Day 1: Crab salad (15–18 servings)</td></tr>
+          <tr><td>Crab sticks (surimi)</td><td>Crab salad</td><td class="num">2 kg</td><td class="num">~€7.50/kg</td><td class="num">€15</td></tr>
+          <tr><td>Canned sweetcorn (1.5 kg) + eggs (20 pcs) + mayonnaise (1 kg)</td><td>Crab salad</td><td class="num">set</td><td class="num">—</td><td class="num">€10</td></tr>
+
+          <tr class="nonveg-cat"><td colspan="5">Day 2: Oven-baked syrnyky (~50 pcs, to be confirmed)</td></tr>
+          <tr><td>Quark / Schichtkäse (20–40%)</td><td>Syrnyky</td><td class="num">4 kg</td><td class="num">~€4.50/kg</td><td class="num">€18</td></tr>
+          <tr><td>Eggs (10 pcs) + sour cream (1 kg)</td><td>Batter and serving</td><td class="num">set</td><td class="num">—</td><td class="num">€7</td></tr>
+
+          <tr class="nonveg-cat"><td colspan="5">Day 3: Meat khinkali (~80 pcs) + borscht</td></tr>
+          <tr><td>Beef/pork mince</td><td>Filling for the meat khinkali</td><td class="num">3.5 kg</td><td class="num">~€9.00/kg</td><td class="num">€32</td></tr>
+          <tr><td>Sour cream (Schmand / Saure Sahne)</td><td>Served with the borscht</td><td class="num">1.5 kg</td><td class="num">~€4.00/kg</td><td class="num">€6</td></tr>
+
+          <tr class="nonveg-cat"><td colspan="5">Day 4: Classic «Shuba» (15–18 servings)</td></tr>
+          <tr><td>Herring fillet (Matjes / Hering)</td><td>Classic «Shuba» (with buffer)</td><td class="num">1.5 kg</td><td class="num">~€10.00/kg</td><td class="num">€15</td></tr>
+          <tr><td>Eggs (10 pcs) + classic mayonnaise (1 kg)</td><td>Classic «Shuba»</td><td class="num">set</td><td class="num">—</td><td class="num">€7</td></tr>
+
+          <tr class="nonveg-cat"><td colspan="5">Day 6: Classic bolognese or bacalhau (15–18 servings)</td></tr>
+          <tr><td>Beef mince (~3 kg) <em>or</em> cod / bacalhau (~3 kg)</td><td>Main dish on Day 6</td><td class="num">3 kg</td><td class="num">~€12.00/kg</td><td class="num">€36</td></tr>
+          <tr><td>Hard cheese (Parmesan / Grana Padano)</td><td>To serve with the bolognese</td><td class="num">0.5 kg</td><td class="num">~€18.00/kg</td><td class="num">€9</td></tr>
+
+          <tr class="subtotal-row">
+            <td colspan="4">SUBTOTAL: Non-vegan category (estimate)</td>
+            <td class="num">~€155</td>
+          </tr>
+          <tr class="total-row">
+            <td colspan="4">TOTAL BUDGET FOR THE STAY (vegan + snacks + coffee bar + non-vegan)</td>
+            <td class="num">~€2,123</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="footnote">*All prices are estimates for German wholesale (Metro, Selgros, Velivery, Asian wholesalers) and may shift with the season and promotions. Dropping the syrnyky on Day 2 cuts the non-vegan receipt by roughly €25.</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleAll(open) {
+      document.querySelectorAll('details.meal').forEach(el => {
+        el.open = open;
+      });
+    }
+  </script>
+</body>
+</html>
