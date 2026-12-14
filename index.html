@@ -159,7 +159,7 @@
       flex-wrap: wrap;
       transition: background 0.15s;
     }
-    details.meal summary::-webkit-details-marker { display: none; }
+    summary::-webkit-details-marker { display: none; } /* Safari малює свій трикутник попри list-style */
     details.meal summary:hover { background: #f9fafb; }
     .meal-title {
       display: flex;
@@ -821,6 +821,39 @@
         </div>
       </div>
     </div>
+
+    <!-- Subtle Impact Stats (Collapsed by default) -->
+    <details class="card" style="padding: 14px 20px; border-style: dashed; border-color: #d1d5db; background: #fafcfb;">
+      <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: #4b5563;">
+        <span><strong style="color: #065f46;">До речі:</strong> приблизний екологічний ефект нашого 80% веганського меню</span>
+        <span style="font-size: 12px; color: #6b7280;">Розгорнути ▾</span>
+      </summary>
+      <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #e5e7eb;">
+        <div class="grid" style="margin-bottom: 10px;">
+          <div class="kpi" style="background: #fff;">
+            <div class="kpi-label">Збережено води</div>
+            <div class="kpi-value" style="font-size: 20px; color: #065f46;">~1 млн л</div>
+            <div class="kpi-sub">~900 тис. – 1,1 млн л (~5 500 ванн)</div>
+          </div>
+          <div class="kpi" style="background: #fff;">
+            <div class="kpi-label">Менше викидів CO₂</div>
+            <div class="kpi-value" style="font-size: 20px; color: #065f46;">~2,0 т</div>
+            <div class="kpi-sub">~1,8–2,2 т (~11 000 км на авто)</div>
+          </div>
+          <div class="kpi" style="background: #fff;">
+            <div class="kpi-label">Збережено землі</div>
+            <div class="kpi-value" style="font-size: 20px; color: #065f46;">~850 м²</div>
+            <div class="kpi-sub">сільгоспугідь під корми</div>
+          </div>
+          <div class="kpi" style="background: #fff;">
+            <div class="kpi-label">Збережено життів</div>
+            <div class="kpi-value" style="font-size: 20px; color: #065f46;">~150 – 250</div>
+            <div class="kpi-sub">з урахуванням риби, птиці та ~1 000 яєць</div>
+          </div>
+        </div>
+        <p class="footnote" style="margin: 0;">*Орієнтовна оцінка на базі ~300 веганських людино-днів заїзду (заміна ~40–45 кг м'яса й риби та молочних продуктів на рослинну основу за усередненими моделями впливу харчування).</p>
+      </div>
+    </details>
 
     <!-- Vegan Shopping List -->
     <div class="card page-break">
