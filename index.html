@@ -3,813 +3,647 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Berlin House — Звірений план харчування, макроси та закупівля</title>
+  <title>Berlin House — План харчування на 67 осіб (2 500 ккал/день, CHEFS CULINAR)</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <div class="top-bar">
-      <div>
-        <h1>Berlin House: План харчування, макроси та закупівля</h1>
-        <p class="subtitle">29 грудня – 4 січня • 70 порцій (60 осіб за календарем + запас) • Усі пропорції звірено з таблицею закупівлі</p>
-      </div>
-      <div class="actions">
-        <span class="lang"><a href="index.html" aria-current="true">UA</a><a href="en.html">EN</a></span>
-        <span class="lang"><a href="index.html" aria-current="true">UA</a><a href="en.html">EN</a></span>
-        <button class="btn btn-outline" onclick="toggleAll(true)">Розгорнути всі рецепти</button>
-        <button class="btn btn-outline" onclick="toggleAll(false)">Згорнути всі</button>
-        <button class="btn" onclick="window.print()">Зберегти в PDF / Друк</button>
-      </div>
+<div class="container">
+  <div class="top-bar">
+    <div>
+      <h1>Berlin House: План харчування, макроси та закупівля</h1>
+      <p class="subtitle">29 грудня – 4 січня • 67 осіб • Ціль: ~2 500 ккал/день зі сніданку та вечері (без снеків) • Сніданки Дні 3–6: 100% веган</p>
     </div>
-
-    <div class="intro-banner">
-      <strong>Як влаштоване харчування:</strong> основа меню — <strong>веганська (~80%)</strong>, а <strong>~20% — не-веганські</strong> порції (винесені в окремий список закупівлі). Святкові винятки: <strong>День 3 («Шуба»)</strong> — 50/50 (~35 веган / ~35 класичних порцій); <strong>День 4</strong> — класичні хачапурі по-мегрельськи (80%) + веган-вареники з картоплею (20%). Щодня є 2 гарячі прийоми їжі + снековий стіл і кава-бар (~2 000–2 150 ккал/день).
+    <div class="actions">
+      <span class="lang"><a href="index.html" aria-current="true">UA</a><a href="en.html">EN</a></span>
+      <button class="btn btn-outline" onclick="toggleAll(true)">Розгорнути всі рецепти</button>
+      <button class="btn btn-outline" onclick="toggleAll(false)">Згорнути всі</button>
+      <button class="btn" onclick="window.print()">Зберегти в PDF / Друк</button>
     </div>
-
-    <!-- KPI -->
-    <div class="grid">
-      <div class="kpi">
-        <div class="kpi-label">Ціль калорійності</div>
-        <div class="kpi-value">~2 050 ккал</div>
-        <div class="kpi-sub">2 прийоми + вівсянка + снеки</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Білок за день</div>
-        <div class="kpi-value">~82 – 88 г</div>
-        <div class="kpi-sub">24–42 г за основний прийом</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Веган + Снеки + Кава</div>
-        <div class="kpi-value">~1 927 €</div>
-        <div class="kpi-sub">орієнтовний опт у Німеччині</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Не-веган (окремий чек)</div>
-        <div class="kpi-value">~221 €</div>
-        <div class="kpi-sub">Разом усе: ~2 148 €</div>
-      </div>
-    </div>
-
-    <!-- Charts -->
-    <div class="card">
-      <h2>Баланс макронутрієнтів (середній за день) та структура бюджету</h2>
-      <div class="two-col">
-        <div class="chart-wrap">
-          <svg width="165" height="165" viewBox="0 0 42 42" role="img" aria-label="Діаграма БЖВ">
-            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#e6e0d4" stroke-width="6"></circle>
-            <!-- Protein 17% -->
-            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#2f8f5b" stroke-width="6" stroke-dasharray="17 83" stroke-dashoffset="25"></circle>
-            <!-- Fat 29% -->
-            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#c4862c" stroke-width="6" stroke-dasharray="29 71" stroke-dashoffset="8"></circle>
-            <!-- Carbs 54% -->
-            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#3f6cb0" stroke-width="6" stroke-dasharray="54 46" stroke-dashoffset="-21"></circle>
-            <text x="21" y="20.5" text-anchor="middle" font-size="4.8" font-weight="700" fill="#16181b">2 050</text>
-            <text x="21" y="24.5" text-anchor="middle" font-size="2.7" fill="#6c7078">ккал / день</text>
-          </svg>
-          <ul class="legend">
-            <li><span class="dot" style="background: var(--protein);"></span><strong>Білки: 17%</strong> (~85 г / 340 ккал)</li>
-            <li><span class="dot" style="background: var(--fat);"></span><strong>Жири: 29%</strong> (~66 г / 594 ккал)</li>
-            <li><span class="dot" style="background: var(--carbs);"></span><strong>Вуглеводи: 54%</strong> (~277 г / 1 108 ккал)</li>
-          </ul>
-        </div>
-        <div>
-          <strong style="font-size: 14px;">Структура загального бюджету (~2 148 €)</strong>
-          <div class="bar-track">
-            <div class="bar-veg" style="width: 90%;"></div>
-            <div class="bar-nonveg" style="width: 10%;"></div>
-          </div>
-          <ul class="legend">
-            <li><span class="dot" style="background: var(--protein);"></span>Веганська база + снеки + кава-бар: <strong>~1 927 € (90%)</strong></li>
-            <li><span class="dot" style="background: var(--nonveg);"></span>Не-веганські продукти: <strong>~221 € (10%)</strong></li>
-          </ul>
-          <p class="footnote">Орієнтовна вартість: ~5,50–6,00 € на людину на день (включно з кавою та чаєм).</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Interactive Menu by Day -->
-    <div class="card">
-      <h2>Меню по днях: точні пропорції на кожну зміну (натисніть на страву)</h2>
-
-      <!-- Daily Snack Bar -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>Щодня: Снековий стіл та Кава-бар (спільний для всіх 70 порцій)</span>
-          <span class="day-totals">Додає за день: ~15 г білка • ~680 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Банановий хліб (на 5 днів), хліб із хумусом, фрукти, кава та чай</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 15 г</span>
-              <span class="pill pill-f">Жири: 22 г</span>
-              <span class="pill pill-c">Вугл.: 106 г</span>
-              <span class="pill pill-k">~680 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Випічка 1 раз на всі дні (5 великих дек бананового хліба, ~250 шм.)</h4>
-                <ul>
-                  <li>Максимально стиглі банани — 11 кг</li>
-                  <li>Борошно пшеничне — 6 кг, Цукор — 2 кг</li>
-                  <li>Олія рослинна — 1,5 л, Соєве/вівсяне молоко — 2,5 л</li>
-                  <li>Волоський горіх або веганські шоколадні дропси — 1,5 кг</li>
-                  <li>Розпушувач (150 г), сода (50 г), кориця, пергамент</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4>Викладка на стіл щодня (× 5 днів)</h4>
-                <ul>
-                  <li>Хліб цільнозерновий/житній — 4 кг/день (~5 буханок)</li>
-                  <li>Хумус — 2 кг/день</li>
-                  <li>Яблука (4 кг) + мандарини (3 кг) = 7 кг/день</li>
-                  <li>Кава (~0,8 кг/день), чай, Вівсяне Barista (~7 л/день)</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 1 -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 1 • 29 грудня (Пн) — День заїзду (без сніданку)</span>
-          <span class="day-totals">Вечеря + снеки: ~54 г білка • ~1 360 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Гречка + соєве м'ясо із соусом Beyond Meat | Салат із крабом (20%)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 39 г</span>
-              <span class="pill pill-f">Жири: 20 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~680 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська частина (~55 порцій / 80%)</h4>
-                <ul>
-                  <li>Гречка суха — 5,5 кг</li>
-                  <li>Сухе соєве м'ясо — 3,6 кг</li>
-                  <li>Beyond Meat (як соус, 1 шт./300 г сухого) — 12 котлет (6 пачок)</li>
-                  <li>Цибуля — 2,5 кг, Морква — 2,0 кг, Часник — 0,3 кг</li>
-                  <li>Соєвий соус — 1,0 л, Олія — 0,8 л, овочевий бульйон, паприка</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина (~15–18 порцій / 20%): Салат із крабом</h4>
-                <ul>
-                  <li>Крабові палички (Surimi) — 2,0 кг</li>
-                  <li>Кукурудза консервована — 1,5 кг</li>
-                  <li>Яйця — 20 шт., Майонез класичний — 1,0 кг</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 2 -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 2 • 30 грудня (Вт)</span>
-          <span class="day-totals">За день (зі снеками та вівсянкою): ~88 г білка • ~2 060 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Сніданок: Тофу-яєчня + чіа-пудинг + вівсянка | Сирники (20% <span class="badge badge-warn">під питанням</span>)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 37 г</span>
-              <span class="pill pill-f">Жири: 28 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~740 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська частина (~55 порцій яєчні + чіа та вівсянка на всіх 70)</h4>
-                <ul>
-                  <li>Тофу — 7,0 кг (3,5 кг звичайного + 3,5 кг копченого)</li>
-                  <li>Квасоля консервована — 3 великі банки (по 2,5 кг)</li>
-                  <li>Сир Violife фета — 0,6 кг (трохи для смаку), Масло Violife — 0,6 кг</li>
-                  <li>Чіа — 1,5 кг, Соєве молоко — 10 л, Сироп — 0,6 кг</li>
-                  <li>Вівсянка — 2,0 кг, Ягоди заморожені — 2,0 кг, Банани — 3,0 кг</li>
-                  <li>Цибуля — 1,0 кг, чорна сіль (100 г), умамі (100 г), куркума (40 г)</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина (~15–18 порцій / ~50 шт., у духовці): Сирники</h4>
-                <ul>
-                  <li>Кисломолочний сир (Quark / Schichtkäse) — 4,0 кг</li>
-                  <li>Яйця — 10 шт., Сметана для подачі — 1,0 кг</li>
-                  <li>Борошно/манка (~0,5 кг) та цукор (~0,4 кг) — зі спільної бакалії</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганський Бібімбап (спільна страва для всіх 70 порцій)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 36 г</span>
-              <span class="pill pill-f">Жири: 18 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~640 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська основа (70 порцій / 100% спільна)</h4>
-                <ul>
-                  <li>Рис (круглий або жасмин) — 6,0 кг (+ 3 кг є в резерві)</li>
-                  <li>Сухе соєве м'ясо — 4,2 кг</li>
-                  <li>Beyond Meat (як соус, 1 шт./300 г сухого) — 14 котлет (7 пачок)</li>
-                  <li>Морква — 4,5 кг, Капуста білокачанна — 5,0 кг, Цибуля — 2,0 кг</li>
-                  <li>Соєвий соус — 1,5 л, Олія — 1,0 л, Часник — 0,4 кг, оцет, спеції</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви в цей вечір немає — усі їдять веганський Бібімбап.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 3 (31 Dec - Shuba 50/50 + Vegan Puree) -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 3 • 31 грудня (Ср) — Новорічний вечір («Шуба» 50/50 + Веган-пюре)</span>
-          <span class="day-totals">За день (зі снеками та вівсянкою): ~80 г білка • ~2 225 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Сніданок: Тофу-яєчня + квасоля + чіа-пудинг + вівсянка (спільний для всіх 70)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 37 г</span>
-              <span class="pill pill-f">Жири: 28 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~740 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська база (70 порцій / 100% спільний)</h4>
-                <ul>
-                  <li>Тофу — 8,0 кг (4,0 кг звичайного + 4,0 кг копченого)</li>
-                  <li>Квасоля консервована — 3 великі банки (по 2,5 кг)</li>
-                  <li>Сир Violife фета — 0,6 кг, Масло Violife — 0,6 кг</li>
-                  <li>Чіа — 1,5 кг, Соєве молоко — 10 л, Сироп — 0,6 кг</li>
-                  <li>Вівсянка — 2,0 кг, Ягоди — 2,0 кг, Банани — 3,0 кг, Цибуля — 1,0 кг</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви на сніданок немає.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганська «Шуба» (50%) + Веган-пюре та цвітна капуста (на всіх) | Класична «Шуба» (50%)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 28 г</span>
-              <span class="pill pill-f">Жири: 40 г</span>
-              <span class="pill pill-c">Вугл.: 84 г</span>
-              <span class="pill pill-k">~805 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська частина (~35 порцій «Шуби» + пюре й цвітна капуста на всіх 70)</h4>
-                <ul>
-                  <li><strong>Веган-Шуба (50%):</strong> Тофу 3,5 кг (1,5 кг звичайного + 2,0 кг копченого), Листи норі — 3 пач., Соєвий соус — 0,5 л, Веганський майонез — 3,0 кг</li>
-                  <li><strong>Овочі на веган-Шубу:</strong> Картопля (3,0 кг), Буряк (3,25 кг), Морква (1,5 кг), Цибуля (0,6 кг), Оливки (1,5 банки), зелена цибуля (3 пучки), кріп (1 пучок), петрушка (1 пучок)</li>
-                  <li><strong>Веган-пюре (на всіх 70):</strong> Картопля (15,0 кг), Масло Violife (1,5 кг), Соєве молоко (4,0 л)</li>
-                  <li><strong>Запечена цвітна капуста (на всіх 70):</strong> Цвітна капуста (15,0 кг), олія, часник, паприка</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина (~35 порцій / 50%): Класична «Шуба»</h4>
-                <ul>
-                  <li>Філе оселедця (Matjes / Hering) — 2,5 кг</li>
-                  <li>Яйця — 20 шт., Майонез класичний — 2,0 кг</li>
-                  <li>Овочі (зі спільної каструлі): Картопля (3,0 кг), Буряк (3,25 кг), Морква (1,5 кг), Цибуля (0,6 кг)</li>
-                  <li>Декор (зі спільного): Оливки (1,5 банки), зелена цибуля (3 пучки), кріп (1 пучок), петрушка (1 пучок)</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 4 (1 Jan - Borscht + Khachapuri 80% / Vegan Varenyky 20%) -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 4 • 1 січня (Чт) — Пізній сніданок (Бранч) + Вечеря (Борщ + Хачапурі 80% / Вареники 20%)</span>
-          <span class="day-totals">За день (зі снеками та вівсянкою): ~76 г білка • ~2 140 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Сніданок (Бранч): Тофу-яєчня + квасоля + чіа-пудинг + вівсянка</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 37 г</span>
-              <span class="pill pill-f">Жири: 28 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~740 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська база (70 порцій / 100% спільний)</h4>
-                <ul>
-                  <li>Тофу — 8,0 кг (4,0 кг звичайного + 4,0 кг копченого)</li>
-                  <li>Квасоля конс. — 3 банки, Violife фета — 0,6 кг, масло — 0,6 кг</li>
-                  <li>Чіа — 1,5 кг, Соєве молоко — 10 л, Сироп — 0,6 кг, Вівсянка — 2,0 кг, Ягоди — 2,0 кг, Банани — 3,0 кг, Цибуля — 1,0 кг</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви на сніданок немає.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганський Борщ (на всіх) + Веган-вареники (20%) | Класичні хачапурі по-мегрельськи (80%) + сметана</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 24 г</span>
-              <span class="pill pill-f">Жири: 18 г</span>
-              <span class="pill pill-c">Вугл.: 115 г</span>
-              <span class="pill pill-k">~720 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганський Борщ (70 порцій) + Веган-вареники (~15–18 порцій / 20%)</h4>
-                <ul>
-                  <li><strong>Борщ (на всіх):</strong> Картопля (10,0 кг), Буряк (7,0 кг), Капуста (7,0 кг), Морква (3,0 кг), Цибуля (2,0 кг), Квасоля конс. (5 великих банок), Томатна паста (2,0 кг), часник, оцет, паприка</li>
-                  <li><strong>Веганська альтернатива хачапурі (20%):</strong> Заморожені вареники з картоплею (5,0 кг), Веганська сметана Crème VEGA (1,0 кг), підсмажена цибуля</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина (~55 порцій / 80%): Класичні хачапурі по-мегрельськи</h4>
-                <ul>
-                  <li><strong>Тісто:</strong> Борошно (5,5 кг), сухі дріжджі (80 г), тепла вода/молоко, олія, сіль, цукор</li>
-                  <li><strong>Начинка та сирна скоринка:</strong> Сир Моцарела / Сулугуні (5,5 кг) + Фета / Hirtenkäse (2,5 кг), Яйця (15 шт.)</li>
-                  <li><strong>До борщу:</strong> Сметана — 1,5 кг</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 5 -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 5 • 2 січня (Пт)</span>
-          <span class="day-totals">За день (зі снеками та вівсянкою): ~94 г білка • ~2 080 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Сніданок: Тофу-яєчня + квасоля + чіа-пудинг + вівсянка (спільний для всіх 70)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 37 г</span>
-              <span class="pill pill-f">Жири: 28 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~740 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська база (70 порцій / 100% спільний)</h4>
-                <ul>
-                  <li>Тофу — 8,0 кг (4,0 кг звичайного + 4,0 кг копченого)</li>
-                  <li>Квасоля конс. — 3 банки, Violife фета — 0,6 кг, масло — 0,6 кг</li>
-                  <li>Чіа — 1,5 кг, Соєве молоко — 10 л, Сироп — 0,6 кг, Вівсянка — 2,0 кг, Ягоди — 2,0 кг, Банани — 3,0 кг, Цибуля — 1,0 кг</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви на сніданок немає.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Сочевичний суп + Картопляне пюре та сейтан (спільна страва для всіх 70)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 42 г</span>
-              <span class="pill pill-f">Жири: 16 г</span>
-              <span class="pill pill-c">Вугл.: 88 г</span>
-              <span class="pill pill-k">~660 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська основа (70 порцій / 100% спільна)</h4>
-                <ul>
-                  <li><strong>Сочевичний суп:</strong> Червона сочевиця (7,0 кг), Томатна паста (2,0 кг), Морква (2,5 кг), Цибуля (1,5 кг), бульйон, часник, зіра</li>
-                  <li><strong>Пюре та сейтан:</strong> Картопля (18,0 кг), Масло Violife (2,0 кг), Соєве молоко (5,0 л), Сейтан готовий (9,0 кг), Цибуля (1,0 кг), соєвий соус (0,5 л)</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви в цей вечір немає.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- Day 6 -->
-      <div class="day-block">
-        <div class="day-header">
-          <span>День 6 • 3 січня (Сб)</span>
-          <span class="day-totals">За день (зі снеками та вівсянкою): ~86 г білка • ~2 040 ккал</span>
-        </div>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Сніданок: Тофу-яєчня + квасоля + чіа-пудинг + вівсянка (спільний для всіх 70)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 37 г</span>
-              <span class="pill pill-f">Жири: 28 г</span>
-              <span class="pill pill-c">Вугл.: 82 г</span>
-              <span class="pill pill-k">~740 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Веганська база (70 порцій / 100% спільний)</h4>
-                <ul>
-                  <li>Тофу — 8,0 кг (4,0 кг звичайного + 4,0 кг копченого)</li>
-                  <li>Квасоля конс. — 3 банки, Violife фета — 0,6 кг, масло — 0,6 кг</li>
-                  <li>Чіа — 1,5 кг, Соєве молоко — 10 л, Сироп — 0,6 кг, Вівсянка — 2,0 кг, Ягоди — 2,0 кг, Банани — 3,0 кг, Цибуля — 1,0 кг</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина</h4>
-                <p class="shared-note">Окремої не-веганської страви на сніданок немає.</p>
-              </div>
-            </div>
-          </div>
-        </details>
-        <details class="meal">
-          <summary>
-            <div class="meal-title"><span class="chevron">▶</span> Вечеря: Грибний суп (на всіх 70) + Веган-болоньєзе (80%) | М'ясне / Бакаляу (20%)</div>
-            <div class="macro-pills">
-              <span class="pill pill-p">Білки: 34 г</span>
-              <span class="pill pill-f">Жири: 19 г</span>
-              <span class="pill pill-c">Вугл.: 78 г</span>
-              <span class="pill pill-k">~620 ккал</span>
-            </div>
-          </summary>
-          <div class="meal-body">
-            <div class="ing-grid">
-              <div class="ing-col">
-                <h4>Грибний суп (70 порцій) + Веган-болоньєзе (~55 порцій)</h4>
-                <ul>
-                  <li><strong>Грибний суп:</strong> Мікс лісових грибів (10,0 кг), Картопля (8,0 кг), Вівсяні вершки Hafer-Cooking (6,0 л), Тофу для подачі (3,5 кг: 1,0 кг натюр + 2,5 кг копч.), Цибуля (1,5 кг), бульйон</li>
-                  <li><strong>Веган-болоньєзе:</strong> Паста (5,5 кг), Сухий соєвий фарш (3,0 кг), Beyond Meat (10 котлет / 5 пач.), Томатна паста (0,7 кг), Цибуля (0,7 кг), часник, трави</li>
-                </ul>
-              </div>
-              <div class="ing-col">
-                <h4 class="nonveg-title">Не-веганська частина (~15–18 порцій / 20%)</h4>
-                <ul>
-                  <li>Фарш яловичий (~3,0 кг) <em>або</em> Тріска/Бакаляу (~3,0 кг)</li>
-                  <li>Сир Пармезан / Грана Падано — 0,5 кг</li>
-                  <li>Паста (1,5 кг зі спільних 7 кг), Томатна паста (0,3 кг), Цибуля (0,3 кг)</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-      </div>
-    </div>
-
-    <!-- Critical Notes -->
-    <div class="card">
-      <h2>Важливі підказки для команд на кухні</h2>
-      <div class="notes-grid">
-        <div class="note-box">
-          <strong>1. Тофу порівну + помірний Violife</strong>
-          На ранкову яєчню змішуємо звичайний і копчений тофу 50/50 — це одразу дає насичений смак. Сир Violife фета додається помірно (0,6 кг на ранок), суто для акценту.
-        </div>
-        <div class="note-box">
-          <strong>2. Beyond Meat як смакова база</strong>
-          Додаємо до страв із сухого соєвого м'яса (Дні 1, 2, 6) у пропорції 1 котлета на кожні 300 г сухого соєвого. Разом потрібно 36 котлет (18 пачок по 2 шт.) або оптовий фарш Beyond Mince.
-        </div>
-        <div class="note-box">
-          <strong>3. Банановий хліб на 5 днів</strong>
-          Випікаємо один раз на 5 великих деках на пергаменті (~250 порцій). Зберігаємо нарізаним під плівкою на кава-барі. Банани для нього мають бути максимально стиглі.
-        </div>
-        <div class="note-box">
-          <strong>4. Тільки консервована квасоля</strong>
-          Суху квасолю не купуємо і не варимо. Беремо великі оптові банки по 2,5 кг — відкрили, промили, додали в борщ або тофу-яєчню.
-        </div>
-        <div class="note-box">
-          <strong>5. Хачапурі 1 січня (80%) + веган-вареники (20%)</strong>
-          Класичні хачапурі зручніше випікати великими на 4–5 деках і різати порційно. Для веганів просто відварюємо готові заморожені вареники з картоплею (5 кг) і подаємо з веган-сметаною та смаженою цибулею.
-        </div>
-        <div class="note-box">
-          <strong>6. Зберігання в літній кухні (зима)</strong>
-          Вакуумований тофу (46 кг), соєве молоко та овочі можуть стояти в прохолодній літній кухні біля вікна. Головне — стежити, щоб температура не падала нижче 0 °C (щоб тофу не перемерз).
-        </div>
-        <div class="note-box" style="grid-column: 1 / -1; border-left-color: #c4862c;">
-          <strong>7. Для порівняння: скільки коштувало б 100% не-веганське меню?</strong>
-          За орієнтовними оптовими цінами в Німеччині 100% не-веганський варіант цього ж меню (з кава-баром і снеками) коштував би <strong>~2 350 – 2 600 €</strong> (на ~200–450 € дорожче за наш план). Попри дешевші сніданки з яйцями та звичайною молочкою, закупівля м'яса й риби на 6 вечерь суттєво здорожчує бюджет.
-        </div>
-      </div>
-    </div>
-
-    <!-- Subtle Impact Stats (Collapsed by default) -->
-    <details class="card" style="padding: 14px 20px; border-style: dashed; border-color: #cfdfd5; background: #f6f9f6;">
-      <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: #5a5f66;">
-        <span><strong style="color: #1d6f4b;">До речі:</strong> приблизний екологічний ефект нашого переважно веганського меню</span>
-        <span style="font-size: 12px; color: #6c7078;">Розгорнути ▾</span>
-      </summary>
-      <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #e6e0d4;">
-        <div class="grid" style="margin-bottom: 10px;">
-          <div class="kpi" style="background: #fffdfa;">
-            <div class="kpi-label">Збережено води</div>
-            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~1 млн л</div>
-            <div class="kpi-sub">~900 тис. – 1,1 млн л (~5 500 ванн)</div>
-          </div>
-          <div class="kpi" style="background: #fffdfa;">
-            <div class="kpi-label">Менше викидів CO₂</div>
-            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~2,0 т</div>
-            <div class="kpi-sub">~1,8–2,2 т (~11 000 км на авто)</div>
-          </div>
-          <div class="kpi" style="background: #fffdfa;">
-            <div class="kpi-label">Збережено землі</div>
-            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~850 м²</div>
-            <div class="kpi-sub">сільгоспугідь під корми</div>
-          </div>
-          <div class="kpi" style="background: #fffdfa;">
-            <div class="kpi-label">Збережено життів</div>
-            <div class="kpi-value" style="font-size: 20px; color: #1d6f4b;">~150 – 250</div>
-            <div class="kpi-sub">риба, птиця та ~1 000 яєць</div>
-          </div>
-        </div>
-        <p class="footnote" style="margin: 0;">*Орієнтовна оцінка на базі ~300 веганських людино-днів заїзду (заміна м'яса, риби та молочних продуктів на рослинну основу за усередненими екологічними моделями).</p>
-      </div>
-    </details>
-
-    <!-- Vegan Shopping List -->
-    <div class="card page-break">
-      <h2>Список закупівлі (Частина 1): Веганська база + Снеки + Кава-бар</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Продукт</th>
-            <th>Точний розподіл по днях</th>
-            <th class="num">Кількість</th>
-            <th class="num">Ціна (опт)</th>
-            <th class="num">Сума (€)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="cat-row"><td colspan="5">Сніданки (5 днів: Дні 2–6)</td></tr>
-          <tr><td>Тофу щільний звичайний (Natur)</td><td>Сніданки (19,5 кг) + Шуба 50% (1,5 кг) + Грибний суп (1,0 кг)</td><td class="num">22 кг</td><td class="num">~6,50 €/кг</td><td class="num">143 €</td></tr>
-          <tr><td>Тофу копчений (Räuchertofu)</td><td>Сніданки (19,5 кг) + Шуба 50% (2,0 кг) + Грибний суп (2,5 кг)</td><td class="num">24 кг</td><td class="num">~7,50 €/кг</td><td class="num">180 €</td></tr>
-          <tr><td>Квасоля консервована (великі банки по 2,5 кг)</td><td>Сніданки (3 банки × 5 дн. = 15) + Борщ (5 банок)</td><td class="num">20 банок</td><td class="num">~4,00 €/шт.</td><td class="num">80 €</td></tr>
-          <tr><td>Вівсяні пластівці (Haferflocken)</td><td>Додаткова ранкова опція: 2,0 кг/день × 5 днів</td><td class="num">10 кг</td><td class="num">~1,50 €/кг</td><td class="num">15 €</td></tr>
-          <tr><td>Насіння чіа</td><td>Чіа-пудинг: 1,5 кг/день × 5 днів</td><td class="num">7,5 кг</td><td class="num">~6,00 €/кг</td><td class="num">45 €</td></tr>
-          <tr><td>Соєве молоко (без цукру)</td><td>Чіа-пудинг (10 л × 5 дн. = 50 л) + Пюре День 3 (4 л) + Пюре День 5 (5 л) + 1 л запас</td><td class="num">60 л</td><td class="num">~1,25 €/л</td><td class="num">75 €</td></tr>
-          <tr><td>Сироп агави або цукор</td><td>Чіа-пудинг та вівсянка: 0,6 кг/день × 5 днів</td><td class="num">3 кг</td><td class="num">~5,00 €/кг</td><td class="num">15 €</td></tr>
-          <tr><td>Сир Violife Greek White (веганська фета, блоки 1 кг)</td><td>Тофу-яєчня (помірно для смаку): 0,6 кг/день × 5 днів</td><td class="num">3 кг</td><td class="num">~13,00 €/кг</td><td class="num">39 €</td></tr>
-          <tr><td>Масло Violife (Vioblock)</td><td>Сніданки (0,6 кг × 5 дн. = 3 кг) + Пюре День 3 (1,5 кг) + Пюре День 5 (2 кг)</td><td class="num">6,5 кг</td><td class="num">~9,00 €/кг</td><td class="num">59 €</td></tr>
-
-          <tr class="cat-row"><td colspan="5">Снековий стіл, Банановий хліб та Кава-бар</td></tr>
-          <tr><td>Кава в зернах/мелена (4 кг) + Чай (~350 пак.)</td><td>Кава-бар на всі 5–6 днів</td><td class="num">набір</td><td class="num">—</td><td class="num">85 €</td></tr>
-          <tr><td>Вівсяне молоко Barista</td><td>Для кави на барі (~7 л/день × 5 днів)</td><td class="num">35 л</td><td class="num">~1,70 €/л</td><td class="num">60 €</td></tr>
-          <tr><td>Банани</td><td>Сніданки/перекус (3 кг × 5 дн. = 15 кг) + Банановий хліб (11 кг)</td><td class="num">26 кг</td><td class="num">~1,50 €/кг</td><td class="num">39 €</td></tr>
-          <tr><td>Продукти на банановий хліб (борошно 6 кг, цукор 2 кг, олія 1,5 л, молоко 2,5 л, горіхи/шоколад 1,5 кг, розпушувач, кориця)</td><td>Випікаємо 1 раз на 5 великих деках (~250 порцій на кава-бар)</td><td class="num">набір</td><td class="num">—</td><td class="num">35 €</td></tr>
-          <tr><td>Хліб цільнозерновий або житній</td><td>Перекус: 4 кг/день × 5 днів (~26 буханок)</td><td class="num">20 кг</td><td class="num">~2,50 €/бух.</td><td class="num">65 €</td></tr>
-          <tr><td>Хумус (великі відра по 1 кг)</td><td>До хліба: 2 кг/день × 5 днів</td><td class="num">10 кг</td><td class="num">~5,50 €/кг</td><td class="num">55 €</td></tr>
-          <tr><td>Яблука (20 кг) + Мандарини (15 кг)</td><td>Фрукти на столі: 7 кг/день × 5 днів</td><td class="num">35 кг</td><td class="num">~2,00 €/кг</td><td class="num">70 €</td></tr>
-          <tr><td>Ягоди заморожені (мікс або малина)</td><td>Топінг у чіа-пудинг та вівсянку: 2 кг/день × 5 днів</td><td class="num">10 кг</td><td class="num">~4,00 €/кг</td><td class="num">40 €</td></tr>
-
-          <tr class="cat-row"><td colspan="5">Білки для обідів / вечерь</td></tr>
-          <tr><td>Сухе соєве м'ясо / соєвий фарш</td><td>День 1 (3,6 кг) + День 2 (4,2 кг) + День 6 (3,0 кг) = 10,8 кг</td><td class="num">11 кг</td><td class="num">~8,50 €/кг</td><td class="num">94 €</td></tr>
-          <tr><td>Котлети Beyond Meat (у пачці 2 шт.)</td><td>1 шт./300 г сухого: Д1 (12) + Д2 (14) + Д6 (10) = 36 шт.</td><td class="num">18 пач. (36 шт.)</td><td class="num">~4,50 €/пач.</td><td class="num">81 €</td></tr>
-          <tr><td>Сейтан (готовий)</td><td>День 5: подається з картопляним пюре</td><td class="num">9 кг</td><td class="num">~9,50 €/кг</td><td class="num">86 €</td></tr>
-          <tr><td>Червона сочевиця</td><td>День 5: сочевичний суп</td><td class="num">7 кг</td><td class="num">~2,80 €/кг</td><td class="num">20 €</td></tr>
-
-          <tr class="cat-row"><td colspan="5">Гриби, овочі та зелень (спільні для веган + не-веган)</td></tr>
-          <tr><td>Заморожений мікс лісових грибів (Waldpilzmischung)</td><td>День 6: грибний суп (уже миті й нарізані)</td><td class="num">10 кг</td><td class="num">~7,00 €/кг</td><td class="num">70 €</td></tr>
-          <tr><td>Картопля</td><td>Д3 Шуба (6) + Д3 Пюре (15) + Д4 Борщ (10) + Д5 Пюре (18) + Д6 Суп (8)</td><td class="num">57 кг</td><td class="num">~1,10 €/кг</td><td class="num">63 €</td></tr>
-          <tr><td>Буряк</td><td>Д3 обидві «Шуби» (6,5 кг) + Д4 Борщ (7,0 кг)</td><td class="num">14 кг</td><td class="num">~1,40 €/кг</td><td class="num">20 €</td></tr>
-          <tr><td>Морква</td><td>Д1 (2) + Д2 (4,5) + Д3 Шуби (3) + Д4 Борщ (3) + Д5 (2,5)</td><td class="num">15 кг</td><td class="num">~1,20 €/кг</td><td class="num">18 €</td></tr>
-          <tr><td>Цибуля ріпчаста</td><td>Сніданки (5) + Д1 (2,5) + Д2 (2) + Д3 Шуби (1,2) + Д4 Борщ/вареники (2) + Д5 (2,5) + Д6 (2,5)</td><td class="num">18 кг</td><td class="num">~1,20 €/кг</td><td class="num">22 €</td></tr>
-          <tr><td>Капуста білокачанна</td><td>День 2 Бібімбап (5 кг) + День 4 Борщ (7 кг)</td><td class="num">12 кг</td><td class="num">~1,20 €/кг</td><td class="num">14 €</td></tr>
-          <tr><td>Цвітна капуста</td><td>День 3: запечена цвітна капуста</td><td class="num">15 кг</td><td class="num">~2,30 €/кг</td><td class="num">35 €</td></tr>
-          <tr><td>Часник свіжий</td><td>Для всіх гарячих страв</td><td class="num">2 кг</td><td class="num">~5,00 €/кг</td><td class="num">10 €</td></tr>
-          <tr><td>Зелена цибуля (6 пучків) + Кріп (2 пучки) + Петрушка (2 пучки)</td><td>День 3: на обидві «Шуби» (веганську та класичну)</td><td class="num">набір</td><td class="num">—</td><td class="num">11 €</td></tr>
-
-          <tr class="cat-row"><td colspan="5">Крупи, паста, вареники, соуси, спеції та розхідники</td></tr>
-          <tr><td>Гречка</td><td>День 1: гарнір до соєвого м'яса</td><td class="num">5,5 кг</td><td class="num">~3,00 €/кг</td><td class="num">17 €</td></tr>
-          <tr><td>Рис круглий або жасмин</td><td>День 2 Бібімбап (6 кг) + 3 кг резерв як додатковий гарнір</td><td class="num">9 кг</td><td class="num">~2,50 €/кг</td><td class="num">23 €</td></tr>
-          <tr><td>Паста (спагеті / пенне)</td><td>День 6 Болоньєзе (5,5 кг веган + 1,5 кг не-веган) + 3 кг резерв</td><td class="num">10 кг</td><td class="num">~2,00 €/кг</td><td class="num">20 €</td></tr>
-          <tr><td>Вареники з картоплею заморожені (веган)</td><td>День 4: веганська альтернатива хачапурі (20% / ~15–18 порцій)</td><td class="num">5 кг</td><td class="num">~5,00 €/кг</td><td class="num">25 €</td></tr>
-          <tr><td>Веганська сметана (Crème VEGA / Oatly)</td><td>День 4: до вареників та веганського борщу</td><td class="num">1 кг</td><td class="num">~9,00 €/кг</td><td class="num">9 €</td></tr>
-          <tr><td>Вівсяні вершки для готування (Hafer-Cooking)</td><td>День 6: заправка для грибного супу</td><td class="num">6 л</td><td class="num">~2,80 €/л</td><td class="num">17 €</td></tr>
-          <tr><td>Веганський майонез (3,0 кг) + Листи норі (3 пач.) + Оливки без кісточок (3 банки)</td><td>День 3: веганська «Шуба» (50%) + оливки на декор обох «Шуб»</td><td class="num">набір</td><td class="num">—</td><td class="num">33 €</td></tr>
-          <tr><td>Томатна паста (5 кг) + Соєвий соус (5 л)</td><td>Борщ, болоньєзе, супи, бібімбап, сніданки</td><td class="num">набір</td><td class="num">—</td><td class="num">35 €</td></tr>
-          <tr><td>Олія рослинна (5 л) + Овочевий бульйон (1,5 кг)</td><td>Смаження, заправки, супи, замочування соєвого м'яса</td><td class="num">набір</td><td class="num">—</td><td class="num">34 €</td></tr>
-          <tr><td>Спеції (Тофу Умамі 0,5 кг, Чорна сіль 0,5 кг, Куркума 0,2 кг, Зіра, Паприка, Сіль 2 кг, Перець, Оцет, Кінза)</td><td>Для всіх страв</td><td class="num">набір</td><td class="num">—</td><td class="num">50 €</td></tr>
-          <tr><td>Кухонні розхідники (пергамент 3 рул., плівка/фольга, сміттєві пакети 120 л)</td><td>Випікання бананового хліба, хачапурі, цвітної капусти, зберігання</td><td class="num">набір</td><td class="num">—</td><td class="num">20 €</td></tr>
-
-          <tr class="subtotal-row">
-            <td colspan="4">РАЗОМ: Веганська база + Снековий стіл + Кава-бар (оцінка)</td>
-            <td class="num">~1 927 €</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- Non-Vegan Shopping List -->
-    <div class="card">
-      <h2>Список закупівлі (Частина 2): Не-веганські продукти <span class="badge badge-red">Окремий чек</span></h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Продукт</th>
-            <th>Для якої страви</th>
-            <th class="num">Кількість</th>
-            <th class="num">Ціна (опт)</th>
-            <th class="num">Сума (€)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="nonveg-cat"><td colspan="5">День 1: Салат із крабом (15–18 порцій)</td></tr>
-          <tr><td>Крабові палички (Surimi)</td><td>Салат із крабом</td><td class="num">2 кг</td><td class="num">~7,50 €/кг</td><td class="num">15 €</td></tr>
-          <tr><td>Кукурудза консервована (1,5 кг) + Яйця (20 шт.) + Майонез (1 кг)</td><td>Салат із крабом</td><td class="num">набір</td><td class="num">—</td><td class="num">10 €</td></tr>
-
-          <tr class="nonveg-cat"><td colspan="5">День 2: Сирники в духовці (~50 шт., під питанням)</td></tr>
-          <tr><td>Кисломолочний сир (Schichtkäse / Quark 20–40%)</td><td>Сирники</td><td class="num">4 кг</td><td class="num">~4,50 €/кг</td><td class="num">18 €</td></tr>
-          <tr><td>Яйця (10 шт.) + Сметана (1 кг)</td><td>Тісто та подача сирників</td><td class="num">набір</td><td class="num">—</td><td class="num">7 €</td></tr>
-
-          <tr class="nonveg-cat"><td colspan="5">День 3: Класична «Шуба» (~35 порцій / 50%)</td></tr>
-          <tr><td>Філе оселедця (Matjes / Hering)</td><td>Класична «Шуба»</td><td class="num">2,5 кг</td><td class="num">~10,00 €/кг</td><td class="num">25 €</td></tr>
-          <tr><td>Яйця (20 шт.) + Майонез класичний (2 кг)</td><td>Класична «Шуба»</td><td class="num">набір</td><td class="num">—</td><td class="num">14 €</td></tr>
-
-          <tr class="nonveg-cat"><td colspan="5">День 4: Класичні хачапурі по-мегрельськи (~55 порцій / 80%) + Борщ</td></tr>
-          <tr><td>Сир Моцарела / Сулугуні (5,5 кг) + Фета / Hirtenkäse (2,5 кг)</td><td>Начинка та сирна скоринка для класичних хачапурі</td><td class="num">8 кг</td><td class="num">~8,60 €/кг</td><td class="num">69 €</td></tr>
-          <tr><td>Борошно пшеничне (5,5 кг) + Сухі дріжджі (80 г)</td><td>Дріжджове тісто для хачапурі</td><td class="num">набір</td><td class="num">—</td><td class="num">8 €</td></tr>
-          <tr><td>Яйця (15 шт.)</td><td>У начинку та для змащування хачапурі</td><td class="num">15 шт.</td><td class="num">—</td><td class="num">4 €</td></tr>
-          <tr><td>Сметана (Schmand / Saure Sahne)</td><td>Для подачі до борщу</td><td class="num">1,5 кг</td><td class="num">~4,00 €/кг</td><td class="num">6 €</td></tr>
-
-          <tr class="nonveg-cat"><td colspan="5">День 6: Класичне Болоньєзе або Бакаляу (15–18 порцій)</td></tr>
-          <tr><td>Фарш яловичий (~3 кг) <em>або</em> тріска/бакаляу (~3 кг)</td><td>Основна страва Дня 6</td><td class="num">3 кг</td><td class="num">~12,00 €/кг</td><td class="num">36 €</td></tr>
-          <tr><td>Сир твердий (Пармезан / Грана Падано)</td><td>Для подачі болоньєзе</td><td class="num">0,5 кг</td><td class="num">~18,00 €/кг</td><td class="num">9 €</td></tr>
-
-          <tr class="subtotal-row">
-            <td colspan="4">РАЗОМ: Не-веганська категорія (оцінка)</td>
-            <td class="num">~221 €</td>
-          </tr>
-          <tr class="total-row">
-            <td colspan="4">ЗАГАЛЬНИЙ БЮДЖЕТ ЗАЇЗДУ (Веган + Снеки + Кава-бар + Не-веган)</td>
-            <td class="num">~2 148 €</td>
-          </tr>
-        </tbody>
-      </table>
-      <p class="footnote">*Усі ціни є орієнтовними для німецького опту (Metro, Selgros, Velivery, Mix Markt, азійські гуртовні) і можуть коливатися залежно від сезону та акцій. Якщо на День 2 відмовитися від сирників, не-веганський чек зменшиться орієнтовно на ~25 €.</p>
-    </div>
-    <!-- Split Logistics: Terra Naturkost vs Metro vs Backup Stores -->
-    <div class="card page-break">
-      <h2>Логістика закупівлі: Terra Naturkost vs Metro vs Резервні магазини</h2>
-
-      <!-- 1. TERRA NATURKOST -->
-      <h3 style="margin: 14px 0 8px; font-size: 15.5px; color: #1d6f4b;">1. Замовляємо з доставкою — Terra Naturkost (Bio-опт)</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Позиція (назва з прайсу Terra)</th>
-            <th>Кількість / Фасування</th>
-            <th class="num">Ціна (Netto)</th>
-            <th class="num">Сума Netto (€)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="cat-row"><td colspan="4">Гастрономія, рослинне молоко та бакалія (pl_gastro)</td></tr>
-          <tr><td>Тофу звичайний — <em>Terra Tofu Natur 1,2kg</em></td><td>19 шт. (22,8 кг)</td><td class="num">5,19 € / шт.</td><td class="num">99 €</td></tr>
-          <tr><td>Сухе соєве м'ясо — <em>Feine Sojaschnetzel 12kg</em></td><td>1 мішок (12 кг)</td><td class="num">6,44 € / кг</td><td class="num">77 €</td></tr>
-          <tr><td>Соєве молоко — <em>GREEN Sojadrink 1Ltr</em> (19% ПДВ)</td><td>6 уп. по 10 л (60 л)</td><td class="num">1,05 € / л</td><td class="num">63 €</td></tr>
-          <tr><td>Вівсяне Barista — <em>Haferdrink Barista 1Ltr</em> (19% ПДВ)</td><td>5 уп. по 8 л (40 л)</td><td class="num">1,65 € / л</td><td class="num">66 €</td></tr>
-          <tr><td>Червона сочевиця — <em>Linsen, rot 5kg</em></td><td>~7 кг (1 мішок + 4×500 г)</td><td class="num">2,98 € / кг</td><td class="num">21 €</td></tr>
-          <tr><td>Паста — <em>GREEN Spaghetti / Penne 5kg</em></td><td>2 мішки (10 кг)</td><td class="num">1,72 € / кг</td><td class="num">17 €</td></tr>
-          <tr><td>Вівсянка — <em>GREEN Haferflocken 500g</em></td><td>20 пачок (10 кг)</td><td class="num">0,96 € / шт.</td><td class="num">19 €</td></tr>
-          <tr><td>Кава в зернах — <em>GREEN Espresso, ganze Bohne 1kg</em></td><td>4 кг (уп. 6×1 кг)</td><td class="num">14,00 € / кг</td><td class="num">56 €</td></tr>
-          <tr><td>Чорна сіль — <em>Kala Namak 100g</em> (арт. 433148)</td><td>1 уп. (5 банок = 500 г)</td><td class="num">2,19 € / шт.</td><td class="num">11 €</td></tr>
-
-          <tr class="cat-row"><td colspan="4">Свіжі овочі та зелень (прайс Obst &amp; Gemüse)</td></tr>
-          <tr><td>Морква — <em>Möhren / Brodowin 10 KG</em></td><td>15 кг (1–2 ящ.)</td><td class="num">1,41 € / кг</td><td class="num">21 €</td></tr>
-          <tr><td>Буряк — <em>Rote Bete 5 KG</em> (або варений у вакуумі на «Шубу»)</td><td>3 ящ. (15 кг)</td><td class="num">1,77 € / кг</td><td class="num">27 €</td></tr>
-          <tr><td>Капуста білокачанна — <em>Weißkohl 6 KG</em></td><td>2 ящ. (12 кг)</td><td class="num">1,91 € / кг</td><td class="num">23 €</td></tr>
-          <tr><td>Зелень — <em>Petersilie</em> (5 пуч.) + <em>Dill</em> (5 пуч.)</td><td>по 1 уп. (5 пучків)</td><td class="num">0,93 / 1,09 €</td><td class="num">10 €</td></tr>
-
-          <tr class="cat-row"><td colspan="4">Опціонально докинути в замовлення Terra (уточнити / додати за бажанням)</td></tr>
-          <tr><td><strong>Яйця (65 шт.)</strong> — у завантажених прайсах відсутні</td><td>Уточнити в менеджера Terra (прайс Frische) або взяти в Metro</td><td class="num">—</td><td class="num">~22 €</td></tr>
-          <tr><td><strong>Дрінки (опц.):</strong> <em>TERRA Apfelsaft 1L</em> (1,35 €), <em>Adelholzener Schorle/Limo 0,5L</em> (0,63 €), <em>Bionade 0,33L</em> (0,71 €), <em>RPQ Wasser 0,5L</em> (0,51 €), <em>Prosecco Tramici</em> (4,71 €)</td><td>За бажанням на стіл та на 31 грудня (+19% ПДВ)</td><td class="num">—</td><td class="num">опц.</td></tr>
-
-          <tr class="subtotal-row">
-            <td colspan="3">РАЗОМ Terra Naturkost (база: ~510 € Netto + ПДВ 7%/19%)</td>
-            <td class="num">~561 € Brutto</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <!-- 2. METRO -->
-      <h3 style="margin: 22px 0 8px; font-size: 15.5px; color: #16181b;">2. Купуємо самі — Metro</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Категорія / Продукти</th>
-            <th>Примітки</th>
-            <th class="num">Орієнтовна сума (€)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="cat-row"><td colspan="3">Овочі, фрукти, хліб та солодощі</td></tr>
-          <tr><td><strong>Картопля</strong> (57 кг)</td><td>Борщ, «Шуба», 2 пюре, грибний суп</td><td class="num">~63 €</td></tr>
-          <tr><td><strong>Фрукти:</strong> Банани (26 кг), Яблука (20 кг), Мандарини (15 кг), Заморожені ягоди (10 кг)</td><td>Чіа-пудинг, банановий хліб, снековий стіл</td><td class="num">~149 €</td></tr>
-          <tr><td><strong>Чорний зерновий хліб</strong> (<em>Schwarzbrot / Vollkorn-Körnerbrot</em>, 20 кг / ~26 бух.)</td><td>Снековий стіл із хумусом та до борщу</td><td class="num">~65 €</td></tr>
-          <tr><td><strong>Усі солодощі та база на банановий хліб:</strong> борошно 6 кг, цукор 2 кг, олія 1,5 л, горіхи/шоколадні дропси 1,5 кг, розпушувач, кориця + Сироп агави (3 кг)</td><td>5 дек бананового хліба + підсолоджувач для чіа/вівсянки</td><td class="num">~50 €</td></tr>
-          <tr><td><strong>Овочі, що лишилися:</strong> Цибуля (18 кг), Цвітна капуста (15 кг), Часник (2 кг), Зелена цибуля (6 пуч.)</td><td>Спільна база</td><td class="num">~75 €</td></tr>
-
-          <tr class="cat-row"><td colspan="3">Бакалія, консерви, молочка та розхідники</td></tr>
-          <tr><td><strong>Квасоля консервована</strong> (20 великих банок по 2,5 кг)</td><td>Сніданки + борщ</td><td class="num">~80 €</td></tr>
-          <tr><td><strong>Хумус</strong> (10 кг у відрах) + <strong>Веганський майонез</strong> (3 кг) + <strong>Оливки без кісточок</strong> (3 банки)</td><td>Снеки та «Шуба»</td><td class="num">~79 €</td></tr>
-          <tr><td><strong>Мікс лісових грибів TK</strong> (10 кг) + <strong>Hafer-Cooking</strong> (6 л) + <strong>Веган-сметана Crème VEGA</strong> (1 кг)</td><td>Грибний суп та подача до вареників/борщу</td><td class="num">~96 €</td></tr>
-          <tr><td><strong>Насіння чіа</strong> (7,5 кг) + <strong>Тофу копчений</strong> (24 кг)</td><td>Сніданки, «Шуба», грибний суп</td><td class="num">~225 €</td></tr>
-          <tr><td><strong>Бакалія та хозтовари:</strong> Рис (9 кг), Томатна паста (5 кг), Соєвий соус (5 л), Олія (5 л), Бульйон (1,5 кг), Чай, Спеції, Пергамент (3 рул.), плівка, пакети 120 л</td><td>Усе у великих оптових фасуваннях</td><td class="num">~145 €</td></tr>
-
-          <tr class="nonveg-cat"><td colspan="3">Весь не-веганський чек (Metro)</td></tr>
-          <tr><td><strong>Не-веганські продукти:</strong> Сир на хачапурі (8 кг) + борошно 5,5 кг/дріжджі, Оселедець (2,5 кг), Крабові палички (2 кг) + кукурудза, Сир на сирники (4 кг), Фарш/тріска (3 кг) + Пармезан (0,5 кг), Сметана (2,5 кг), Майонез (3 кг) + Яйця (65 шт., якщо не в Terra)</td><td>Усе в одному місці за оптовими цінами</td><td class="num">~221 €</td></tr>
-
-          <tr class="subtotal-row">
-            <td colspan="2">РАЗОМ Metro (орієнтовно)</td>
-            <td class="num">~1 248 €</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <!-- 3. MAY BE MISSING IN METRO -->
-      <h3 style="margin: 22px 0 8px; font-size: 15.5px; color: #92400e;">3. Чого може не бути в Metro (резервні точки: Mix Markt / Asia Markt / Velivery)</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Продукт</th>
-            <th>Кількість</th>
-            <th>Де гарантовано докупити, якщо не буде в Metro</th>
-            <th class="num">Оцінка (€)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>Violife:</strong> Greek White (фета, 3 кг) + Vioblock (6,5 кг)</td><td>9,5 кг</td><td>Velivery (онлайн з доставкою) або Bio Company / Veganz</td><td class="num">~98 €</td></tr>
-          <tr><td><strong>Beyond Meat:</strong> котлети (18 пач. / 36 шт.) або фарш</td><td>36 шт.</td><td>Velivery / великі REWE або Edeka (у Metro буває не завжди)</td><td class="num">~81 €</td></tr>
-          <tr><td><strong>Сейтан готовий</strong></td><td>9 кг</td><td>Velivery / Asia Markt / Bio Company (у Terra є 1 кг по 14,99 € netto)</td><td class="num">~86 €</td></tr>
-          <tr><td><strong>Вареники з картоплею заморожені (веган)</strong></td><td>5 кг</td><td><strong>Mix Markt</strong> (у Metro зазвичай немає)</td><td class="num">~25 €</td></tr>
-          <tr><td><strong>Смажена коричнева гречка</strong></td><td>5,5 кг</td><td><strong>Mix Markt</strong> (у Terra є лише зелена 5 кг або смажена мішком 25 кг)</td><td class="num">~17 €</td></tr>
-          <tr><td><strong>Приправа «Тофу Умамі»</strong> (0,5 кг) + <strong>Листи норі</strong> (3 пач.)</td><td>набір</td><td>Норі — <strong>Asia Markt</strong> (або Terra арт. 445033); Умамі — онлайн або замінити на харчові дріжджі (Hefeflocken)</td><td class="num">~22 €</td></tr>
-          <tr class="subtotal-row">
-            <td colspan="3">РАЗОМ Резервні точки (якщо не знайдеться в Metro)</td>
-            <td class="num">~329 €</td>
-          </tr>
-        </tbody>
-      </table>
-      <p class="footnote">*Сума всіх трьох кошиків (~561 € Terra + ~1 248 € Metro + ~329 € резерв = ~2 138 €) вкладається в наш плановий бюджет (~2 148 €).</p>
-    </div>
-
   </div>
 
-  <script>
-    function toggleAll(open) {
-      document.querySelectorAll('details.meal').forEach(el => {
-        el.open = open;
-      });
-    }
-  </script>
+  <div class="intro-banner">
+    <strong>Як влаштоване харчування (67 людей):</strong> основні 2 прийоми їжі (сніданок + вечеря) розраховані на <strong>~2 539 ккал/день</strong>. Банановий хліб, снековий стіл і кава-бар працюють як додатковий бонус. Сніданки у Дні 3–6 — <strong>100% веган</strong> (тофу-яєчня, квасоля, чіа-пудинг із кокосовим молоком, манго та волоським горіхом, вівсянка, тости — <strong>жодних яєць зранку</strong>); у <strong>День 2</strong> — чізкейк із лохиною (80% / 54 порції по 500 г) + солодкий тофу-омлет (20% / 13 порцій). На вечерю: <strong>День 3</strong> — «Шуба» 50/50 + веган-пюре; <strong>День 4</strong> — борщ + веганський пиріг Кіш (по 250 г на кожного); <strong>День 5</strong> — сочевичний суп + хачапурі (80%) / веган-вареники (20%).
+  </div>
+
+  <!-- KPI -->
+  <div class="grid">
+    <div class="kpi">
+      <div class="kpi-label">Сніданок + Вечеря</div>
+      <div class="kpi-value">~2 539 ккал</div>
+      <div class="kpi-sub">без урахування банана-бреду та снеків</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Білок за день</div>
+      <div class="kpi-value">~115 г</div>
+      <div class="kpi-sub">53–70 г сніданок + 35–81 г вечеря</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Веган + Снеки + Кава</div>
+      <div class="kpi-value">~2 243 €</div>
+      <div class="kpi-sub">орієнтовний опт у Німеччині</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Не-веган (окремий чек)</div>
+      <div class="kpi-value">~341 €</div>
+      <div class="kpi-sub">Разом усе: ~2 584 €</div>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="card">
+    <h2>Баланс макронутрієнтів (сніданок + вечеря = 2 539 ккал) та структура бюджету</h2>
+    <div class="two-col">
+      <div class="chart-wrap">
+        <svg width="165" height="165" viewBox="0 0 42 42" role="img" aria-label="Діаграма БЖВ">
+          <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#e6e0d4" stroke-width="6"></circle>
+          <!-- Protein 18% -->
+          <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#2f8f5b" stroke-width="6" stroke-dasharray="18 82" stroke-dashoffset="25"></circle>
+          <!-- Fat 36% -->
+          <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#c4862c" stroke-width="6" stroke-dasharray="36 64" stroke-dashoffset="7"></circle>
+          <!-- Carbs 46% -->
+          <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#3f6cb0" stroke-width="6" stroke-dasharray="46 54" stroke-dashoffset="-29"></circle>
+          <text x="21" y="20.5" text-anchor="middle" font-size="4.8" font-weight="700" fill="#16181b">2 539</text>
+          <text x="21" y="24.5" text-anchor="middle" font-size="2.7" fill="#6c7078">ккал / день</text>
+        </svg>
+        <ul class="legend">
+          <li><span class="dot" style="background: var(--protein);"></span><strong>Білки: 18%</strong> (~115 г / 460 ккал)</li>
+          <li><span class="dot" style="background: var(--fat);"></span><strong>Жири: 36%</strong> (~101 г / 909 ккал)</li>
+          <li><span class="dot" style="background: var(--carbs);"></span><strong>Вуглеводи: 46%</strong> (~292 г / 1 168 ккал)</li>
+        </ul>
+      </div>
+      <div>
+        <strong style="font-size: 14px;">Структура загального бюджету (~2 584 €)</strong>
+        <div class="bar-track">
+          <div class="bar-veg" style="width: 87%;"></div>
+          <div class="bar-nonveg" style="width: 13%;"></div>
+        </div>
+        <ul class="legend">
+          <li><span class="dot" style="background: var(--protein);"></span>Веганська база + снеки + кава-бар: <strong>~2 243 € (87%)</strong></li>
+          <li><span class="dot" style="background: var(--nonveg);"></span>Не-веганські продукти: <strong>~341 € (13%)</strong></li>
+        </ul>
+        <p class="footnote">Орієнтовна вартість: ~6,43 € на людину на день (включно з кавою, чаєм та бонусним снек-баром).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Menu by Day -->
+  <div class="card">
+    <h2>Меню по днях на 67 людей: точні пропорції на кожну зміну (натисніть на страву)</h2>
+
+    <!-- Daily Snack Bar -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>Бонус щодня (понад 2 500 ккал): Снековий стіл та Кава-бар (на всіх 67)</span>
+        <span class="day-totals">Додатково: ~15 г білка • ~680 ккал/день</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Банановий хліб із волоським горіхом, чорний зерновий і тостовий хліб, хумус, манго-пюре, фрукти, кава/чай</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: +15 г</span>
+            <span class="pill pill-f">Жири: +22 г</span>
+            <span class="pill pill-c">Вугл.: +105 г</span>
+            <span class="pill pill-k">+680 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Випічка 1 раз на всі дні (5 великих дек бананового хліба, ~240 шм.)</h4>
+              <ul>
+                <li>Максимально стиглі банани — 10,5 кг</li>
+                <li><strong>Волоський горіх (грецький горіх)</strong> — 1,5 кг</li>
+                <li>Борошно пшеничне — 6 кг, Цукор — 2 кг</li>
+                <li>Соняшникова олія — 1,5 л, Кокосове молоко — 1,5 л</li>
+                <li>Розпушувач (150 г), сода (50 г), кориця, пергамент</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4>Викладка на стіл щодня (× 5 днів)</h4>
+              <ul>
+                <li>Чорний зерновий хліб — 3,5 кг/день (~22 бух. на заїзд) + Тостовий хліб (~2,5 кг на заїзд, решта на сніданки й борщ)</li>
+                <li>Хумус — 2 кг/день, <strong>Манго-пюре</strong> — 0,3 кг/день на тости</li>
+                <li>Яблука (3,6 кг) + мандарини (2,8 кг) = 6,4 кг/день</li>
+                <li>Кава (~0,8 кг/день), чай, Вівсяне Barista (~7 л/день)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 1 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 1 • 29 грудня (Пн) — День заїзду (без сніданку)</span>
+        <span class="day-totals">Тільки вечеря (без снеків): ~81 г білка • ~1 308 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Гречка + соєве м'ясо із соусом Beyond Meat (80% / 54 порц.) | Салат із крабом (20% / 13 порц.)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 81 г</span>
+            <span class="pill pill-f">Жири: 44 г</span>
+            <span class="pill pill-c">Вугл.: 160 г</span>
+            <span class="pill pill-k">~1 308 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська частина (54 порції / 80%)</h4>
+              <ul>
+                <li>Гречка суха — 9,5 кг (~175 г сухої на людину)</li>
+                <li>Сухе соєве м'ясо — 5,4 кг (100 г сухого на людину)</li>
+                <li>Beyond Meat (як соус, 1 шт./300 г сухого) — 18 котлет</li>
+                <li>Цибуля — 2,5 кг, Морква — 2,5 кг, Часник — 0,3 кг</li>
+                <li>Соєвий соус — 1,0 л, Соняшникова олія — 1,6 л, овочевий бульйон, паприка</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина (13 порцій / 20%): Салат із крабом</h4>
+              <ul>
+                <li>Крабові палички (Surimi) — 1,6 кг</li>
+                <li>Кукурудза консервована — 1,2 кг</li>
+                <li>Яйця — 16 шт., Майонез класичний — 0,8 кг</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 2 • 30 грудня (Вт) — Чізкейк із лохиною (80%) + Солодкий тофу-омлет (20%)</span>
+        <span class="day-totals">Сніданок + Вечеря (без снеків): ~135 г білка • ~2 491 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Сніданок: Солодкий тофу-омлет (13 порц.) + чіа/вівсянка/тости (на всіх 67) | Чізкейк із лохиною (54 порц. по 500 г)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 70 г</span>
+            <span class="pill pill-f">Жири: 40 г</span>
+            <span class="pill pill-c">Вугл.: 136 г</span>
+            <span class="pill pill-k">~1 174 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська частина (Солодкий тофу-омлет 13 порц. + чіа/вівсянка/тости на всіх 67)</h4>
+              <ul>
+                <li><strong>Солодкий тофу-омлет (13 порцій):</strong> Тофу звичайний Natur (2,0 кг), Соєве молоко (1,0 л), Банани стиглі (1,0 кг), Борошно/крохмаль (0,25 кг), сироп, ваніль, кориця</li>
+                <li><strong>Чіа-пудинг, вівсянка та тости (на всіх 67):</strong> Чіа (2,0 кг), Соєве молоко (11 л) + Кокосове молоко (1,5 л), Манго-пюре (0,4 кг), Волоський горіх (0,6 кг), Сироп (0,8 кг), Вівсянка (2,8 кг), Ягоди (2,2 кг), Банани (3,5 кг), Тостовий хліб (2,0 кг)</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина (54 порції / 80%): Чізкейк із лохиною (27 кг готового торту)</h4>
+              <ul>
+                <li>Нежирний сир (Magerquark) — 15,5 кг (31 заміс по 500 г; купуємо 16 кг)</li>
+                <li>Ванільний пудинг (Vanille-Puddingpulver) — 31 пакетик (купуємо 32 пач.)</li>
+                <li>Яйця — 124 шт. (4 шт. × 31 заміс), Вершкове масло для форм (~0,3 кг)</li>
+                <li>Лохина (Blueberries) — 4,65 кг (по 150 г на заміс; купуємо 5 кг)</li>
+                <li>Цукор / мед (~1,5 кг), екстракт ванілі, цукрова пудра (випікати 1 год при 160 °C з водою в духовці, охолодити ніч)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганський Бібімбап (спільна страва для всіх 67 порцій)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 65 г</span>
+            <span class="pill pill-f">Жири: 40 г</span>
+            <span class="pill pill-c">Вугл.: 173 г</span>
+            <span class="pill pill-k">~1 317 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська основа (67 порцій / 100% спільна)</h4>
+              <ul>
+                <li>Рис (круглий або жасмин) — 11,5 кг (+ 1,5 кг є в резерві)</li>
+                <li>Сухе соєве м'ясо — 6,0 кг (~90 г сухого на людину)</li>
+                <li>Beyond Meat (як соус, 1 шт./300 г сухого) — 20 котлет</li>
+                <li>Морква — 5,0 кг, Капуста білокачанна — 5,5 кг, Цибуля — 2,5 кг</li>
+                <li>Соєвий соус — 1,5 л, Соняшникова олія — 1,7 л, <strong>Кунжутна олія (Sesamöl) — 0,4 л</strong>, Часник — 0,4 кг, оцет, спеції</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина</h4>
+              <p class="shared-note">Окремої не-веганської страви в цей вечір немає — усі їдять веганський Бібімбап.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 3 • 31 грудня (Ср) — Фул-веган сніданок + Новорічна вечеря («Шуба» 50/50 + Веган-пюре)</span>
+        <span class="day-totals">Сніданок + Вечеря (без снеків): ~88 г білка • ~2 615 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Сніданок (100% веган на всіх 67): Тофу-яєчня + квасоля + чіа-пудинг + вівсянка + тости</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 53 г</span>
+            <span class="pill pill-f">Жири: 58 г</span>
+            <span class="pill pill-c">Вугл.: 105 г</span>
+            <span class="pill pill-k">~1 146 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська база (на всіх 67 осіб / 100% спільний)</h4>
+              <ul>
+                <li>Тофу — 11,0 кг (5,5 кг звичайного + 5,5 кг копченого)</li>
+                <li>Квасоля консервована — 4 великі банки (по 2,5 кг)</li>
+                <li>Сир Violife фета — 0,75 кг, Масло Violife — 0,75 кг</li>
+                <li>Чіа — 2,0 кг, Соєве молоко (11 л) + Кокосове молоко (1,5 л), Манго-пюре (0,4 кг), Волоський горіх (0,6 кг), Сироп (0,8 кг), Вівсянка (2,8 кг), Ягоди (2,2 кг), Банани (3,5 кг), Тостовий хліб (2,0 кг), Цибуля (1,0 кг), чорна сіль, умамі, куркума</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина</h4>
+              <p class="shared-note">Немає — сніданок повністю веганський (без яєць).</p>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганська «Шуба» (34 порц.) + Веган-пюре та цвітна капуста (на всіх 67) | Класична «Шуба» (33 порц.)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 35 г</span>
+            <span class="pill pill-f">Жири: 107 г</span>
+            <span class="pill pill-c">Вугл.: 94 г</span>
+            <span class="pill pill-k">~1 469 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська частина (34 порції «Шуби» + пюре й цвітна капуста на всіх 67)</h4>
+              <ul>
+                <li><strong>Веган-Шуба (50%):</strong> Тофу 4,0 кг (1,8 кг звичайного + 2,2 кг копченого), Листи норі — 3 пач., Соєвий соус — 0,5 л, Веганський майонез — 3,2 кг</li>
+                <li><strong>Овочі на веган-Шубу:</strong> Картопля (3,0 кг), Буряк (3,75 кг), Морква (1,75 кг), Цибуля (0,75 кг), Оливки (1,5 банки), зелена цибуля (3 пучки), кріп (1 пучок), петрушка (1 пучок)</li>
+                <li><strong>Веган-пюре (на всіх 67):</strong> Картопля (17,0 кг), Масло Violife (1,8 кг), Соєве молоко (5,0 л)</li>
+                <li><strong>Запечена цвітна капуста (на всіх 67):</strong> Цвітна капуста (15,0 кг), олія (0,8 л), часник, паприка</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина (33 порції / 50%): Класична «Шуба»</h4>
+              <ul>
+                <li>Філе оселедця (Matjes / Hering) — 2,5 кг</li>
+                <li>Яйця — 20 шт., Майонез класичний — 2,0 кг</li>
+                <li>Овочі (зі спільної каструлі): Картопля (3,0 кг), Буряк (3,75 кг), Морква (1,75 кг), Цибуля (0,75 кг)</li>
+                <li>Декор (зі спільного): Оливки (1,5 банки), зелена цибуля (3 пучки), кріп (1 пучок), петрушка (1 пучок)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 4 • 1 січня (Чт) — Фул-веган Бранч + Вечеря (Веганський Борщ + Веганський пиріг Кіш по 250 г)</span>
+        <span class="day-totals">Сніданок + Вечеря (без снеків): ~92 г білка • ~2 482 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Сніданок / Бранч (100% веган на всіх 67): Тофу-яєчня + квасоля + чіа-пудинг + вівсянка + тости</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 53 г</span>
+            <span class="pill pill-f">Жири: 58 г</span>
+            <span class="pill pill-c">Вугл.: 105 г</span>
+            <span class="pill pill-k">~1 146 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська база (на всіх 67 осіб / 100% спільний)</h4>
+              <ul>
+                <li>Тофу — 11,0 кг (5,5 кг звичайного + 5,5 кг копченого)</li>
+                <li>Квасоля конс. — 4 банки, Violife фета — 0,75 кг, масло — 0,75 кг</li>
+                <li>Чіа — 2,0 кг, Соєве молоко (11 л) + Кокосове молоко (1,5 л), Манго-пюре (0,4 кг), Волоський горіх (0,6 кг), Сироп (0,8 кг), Вівсянка (2,8 кг), Ягоди (2,2 кг), Банани (3,5 кг), Тостовий хліб (2,0 кг), Цибуля (1,0 кг)</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина</h4>
+              <p class="shared-note">Немає — бранч повністю веганський (без яєць).</p>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Веганський Борщ + Веганський пиріг Кіш (по 250 г на кожного = ~17 кг на всіх 67)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 39 г</span>
+            <span class="pill pill-f">Жири: 64 г</span>
+            <span class="pill pill-c">Вугл.: 154 г</span>
+            <span class="pill pill-k">~1 336 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська основа (на всіх 67 порцій / 100% спільна)</h4>
+              <ul>
+                <li><strong>Веганський пиріг Кіш (67 × 250 г = 16,75 кг → ~17 кг готового пирога):</strong> рецепта поки немає — у закупівлю закладено базовий набір на ~17 кг готового пирога (пісочне тісто + начинка з тофу/нутового борошна/вершків та овочів, ~75 €)</li>
+                <li><strong>Веганський Борщ (на всіх 67):</strong> Картопля (12,0 кг), Буряк (8,0 кг), Капуста (7,5 кг), Морква (3,5 кг), Цибуля (2,0 кг), Квасоля конс. (5 великих банок), Томатна паста (2,0 кг), олія (1,8 л), часник, оцет, паприка + Хліб до борщу (2,5 кг)</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганський додаток (опціонально)</h4>
+              <ul>
+                <li>Сметана до борщу — 1,5 кг</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 5 • 2 січня (Пт) — Фул-веган сніданок + Сочевичний суп + Хачапурі (80%) / Веган-вареники (20%)</span>
+        <span class="day-totals">Сніданок + Вечеря (без снеків): ~121 г білка • ~2 528 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Сніданок (100% веган на всіх 67): Тофу-яєчня + квасоля + чіа-пудинг + вівсянка + тости</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 53 г</span>
+            <span class="pill pill-f">Жири: 58 г</span>
+            <span class="pill pill-c">Вугл.: 105 г</span>
+            <span class="pill pill-k">~1 146 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська база (на всіх 67 осіб / 100% спільний)</h4>
+              <ul>
+                <li>Тофу — 11,0 кг (5,5 кг звичайного + 5,5 кг копченого)</li>
+                <li>Квасоля конс. — 4 банки, Violife фета — 0,75 кг, масло — 0,75 кг</li>
+                <li>Чіа — 2,0 кг, Соєве молоко (11 л) + Кокосове молоко (1,5 л), Манго-пюре (0,4 кг), Волоський горіх (0,6 кг), Сироп (0,8 кг), Вівсянка (2,8 кг), Ягоди (2,2 кг), Банани (3,5 кг), Тостовий хліб (2,0 кг), Цибуля (1,0 кг)</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина</h4>
+              <p class="shared-note">Немає — сніданок повністю веганський (без яєць).</p>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Сочевичний суп (на всіх 67) + Веган-вареники (13 порц.) | Класичні хачапурі по-мегрельськи (54 порц.)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 68 г</span>
+            <span class="pill pill-f">Жири: 70 г</span>
+            <span class="pill pill-c">Вугл.: 144 г</span>
+            <span class="pill pill-k">~1 382 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Сочевичний суп (на всіх 67) + Веган-вареники (13 порцій / 20%)</h4>
+              <ul>
+                <li><strong>Сочевичний суп (на всіх 67):</strong> Червона сочевиця (7,5 кг), Томатна паста (2,0 кг), Морква (2,5 кг), Цибуля (1,5 кг), олія (1,0 л), бульйон, часник, зіра</li>
+                <li><strong>Веганська альтернатива хачапурі (13 порцій / 20%):</strong> Заморожені вареники з картоплею (4,5 кг), Веганська сметана Crème VEGA (1,0 кг), підсмажена цибуля</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина (54 порції / 80%): Класичні хачапурі по-мегрельськи</h4>
+              <ul>
+                <li><strong>Тісто:</strong> Борошно (5,5 кг), сухі дріжджі (80 г), Вершкове масло (~1,2 кг у тісто та для змащування), тепла вода/молоко, сіль, цукор</li>
+                <li><strong>Начинка та сирна скоринка:</strong> Сир Моцарела / Сулугуні (5,0 кг) + Фета / Hirtenkäse (2,5 кг), Яйця (15 шт.)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="day-block">
+      <div class="day-header">
+        <span>День 6 • 3 січня (Сб) — Фул-веган сніданок + Грибний суп + Болоньєзе (80/20)</span>
+        <span class="day-totals">Сніданок + Вечеря (без снеків): ~133 г білка • ~2 527 ккал</span>
+      </div>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Сніданок (100% веган на всіх 67): Тофу-яєчня + квасоля + чіа-пудинг + вівсянка + тости</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 53 г</span>
+            <span class="pill pill-f">Жири: 58 г</span>
+            <span class="pill pill-c">Вугл.: 105 г</span>
+            <span class="pill pill-k">~1 146 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Веганська база (на всіх 67 осіб / 100% спільний)</h4>
+              <ul>
+                <li>Тофу — 11,0 кг (5,5 кг звичайного + 5,5 кг копченого)</li>
+                <li>Квасоля конс. — 4 банки, Violife фета — 0,75 кг, масло — 0,75 кг</li>
+                <li>Чіа — 2,0 кг, Соєве молоко (11 л) + Кокосове молоко (1,5 л), Манго-пюре (0,4 кг), Волоський горіх (0,6 кг), Сироп (0,8 кг), Вівсянка (2,8 кг), Ягоди (2,2 кг), Банани (3,5 кг), Тостовий хліб (2,0 кг), Цибуля (1,0 кг)</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина</h4>
+              <p class="shared-note">Немає — сніданок повністю веганський (без яєць).</p>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="meal">
+        <summary>
+          <div class="meal-title"><span class="chevron">▶</span> Вечеря: Грибний суп (на всіх 67) + Веган-болоньєзе (54 порц.) | М'ясне / Бакаляу (13 порц.)</div>
+          <div class="macro-pills">
+            <span class="pill pill-p">Білки: 80 г</span>
+            <span class="pill pill-f">Жири: 51 г</span>
+            <span class="pill pill-c">Вугл.: 173 г</span>
+            <span class="pill pill-k">~1 381 ккал</span>
+          </div>
+        </summary>
+        <div class="meal-body">
+          <div class="ing-grid">
+            <div class="ing-col">
+              <h4>Грибний суп (67 порцій) + Веган-болоньєзе (54 порції)</h4>
+              <ul>
+                <li><strong>Грибний суп:</strong> Мікс лісових грибів (10,5 кг), Картопля (9,0 кг), Вівсяні вершки Hafer-Cooking (7,0 л), Тофу для подачі (4,0 кг: 1,2 кг натюр + 2,8 кг копч.), Цибуля (1,5 кг), бульйон</li>
+                <li><strong>Веган-болоньєзе:</strong> Паста (8,5 кг), Сухий соєвий фарш (4,2 кг), Beyond Meat (14 котлет), Томатна паста (0,7 кг), Цибуля (0,5 кг), оливкова/соняшникова олія (1,4 л), часник, трави</li>
+              </ul>
+            </div>
+            <div class="ing-col">
+              <h4 class="nonveg-title">Не-веганська частина (13 порцій / 20%)</h4>
+              <ul>
+                <li>Фарш яловичий (~2,5 кг) <em>або</em> Тріска/Бакаляу (~2,5 кг)</li>
+                <li>Сир Пармезан / Грана Падано — 0,4 кг</li>
+                <li>Паста (2,0 кг зі спільних 10,5 кг), Томатна паста (0,3 кг), Цибуля (0,2 кг)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- Critical Notes -->
+  <div class="card">
+    <h2>Важливі підказки для команд на кухні</h2>
+    <div class="notes-grid">
+      <div class="note-box">
+        <strong>1. Чізкейк із лохиною (27 кг готового торту на 30 грудня)</strong>
+        31 заміс за рецептом (15,5 кг Magerquark, 31 пачка ванільного пудингу, 124 яйця, 4,65 кг лохини). Випікаємо ввечері 29 грудня при 160 °C (1 год із мискою води в духовці) на 3–4 глибоких деках і залишаємо на ніч у холодильнику.
+      </div>
+      <div class="note-box">
+        <strong>2. Веганський пиріг Кіш (1 січня, 250 г на кожного = ~17 кг)</strong>
+        Оскільки точного рецепта ще немає, у список закладено орієнтовний продуктовий набір на ~17 кг готового пирога (~75 €: борошно, веган-масло/олія, тофу, нутове борошно/вершки та овочі). Як тільки затвердите рецепт, уточнимо грамовки.
+      </div>
+      <div class="note-box">
+        <strong>3. Чіа-пудинг із кокосовим молоком, манго-пюре та горіхами</strong>
+        Кокосове молоко (9 л) додаємо до соєвого для кремовості, а манго-пюре (3,5 кг) та волоські горіхи (3 кг) виставляємо як топінги до чіа-пудингу й тостового хліба.
+      </div>
+      <div class="note-box">
+        <strong>4. Розділення олій та масла на кухні</strong>
+        <strong>Соняшникова олія (8 л)</strong> — для смаження; <strong>оливкова (2,5 л)</strong> та <strong>кунжутна (0,5 л)</strong> — для заправки салатів, Бібімбапу та пасти. Для не-веганських страв (хачапурі, форми під чізкейк) є <strong>2 кг вершкового масла</strong>.
+      </div>
+      <div class="note-box">
+        <strong>5. Beyond Meat як смакова база (1 коробка = 40 котлет)</strong>
+        Додаємо до страв із сухого соєвого м'яса (Дні 1, 2, 6) у пропорції 1 котлета на ~350 г сухого соєвого. Однієї гастро-коробки (40×113 г) якраз вистачає на весь заїзд.
+      </div>
+      <div class="note-box">
+        <strong>6. Хачапурі 2 січня (80%) + веган-вареники (20%)</strong>
+        Класичні хачапурі зручніше випікати великими на 4–5 деках і різати порційно. Для веганів відварюємо готові заморожені вареники з картоплею (4,5 кг) із веган-сметаною.
+      </div>
+    </div>
+  </div>
+
+  <!-- Split Logistics: CHEFS CULINAR (Free Delivery) vs Metro vs Specialty Stores -->
+  <div class="card page-break">
+    <h2>Логістика закупівлі: CHEFS CULINAR (безкоштовна доставка) vs Metro vs Спецмагазини</h2>
+    <p class="footnote" style="margin-top: 0; margin-bottom: 14px;">
+      <strong>Оптимізація під безкоштовну доставку:</strong> ~87% усього кошика (включно з 44 кг картоплі, усіма свіжими овочами, зеленню, замороженими ягодами, тофу, бакалією, 100+ л рослинного молока та всім не-веганським чеком) привозить однією безкоштовною доставкою <strong>CHEFS CULINAR</strong>. У <strong>Metro</strong> їдемо лише за свіжим хлібом, стиглими фруктами та волоським горіхом.
+    </p>
+
+    <!-- 1. CHEFS CULINAR -->
+    <h3 style="margin: 14px 0 8px; font-size: 15.5px; color: #1d6f4b;">1. Основне замовлення — CHEFS CULINAR (shop.chefsculinar.de • Доставка: 0 €)</h3>
+    <table>
+      <thead>
+      <tr>
+        <th>Категорія / Позиція</th>
+        <th>Орієнтир у каталозі CHEFS CULINAR</th>
+        <th>Кількість</th>
+        <th class="num">Оцінка Brutto (€)</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="cat-row"><td colspan="4">Тофу, рослинні білки та веган-сири</td></tr>
+      <tr><td><strong>Тофу звичайний (Natur)</strong> + <strong>Тофу копчений</strong></td><td>Tofu Natur + Räuchertofu (Gastro-Blöcke)</td><td>27 кг + 27 кг</td><td class="num">~359 €</td></tr>
+      <tr><td><strong>Сухе соєве м'ясо (дрібне)</strong></td><td>Sojaschnetzel fein <em>(2×5 kg Karton — оформити за 4–5 дн., передзамовлення!)</em></td><td>16 кг</td><td class="num">~115 €</td></tr>
+      <tr><td><strong>Котлети Beyond Meat</strong> (смакова база)</td><td>TK Beyond Burger (гастро-коробка 40×113 г = 4,52 кг)</td><td>1 коробка (40 шт.)</td><td class="num">~95 €</td></tr>
+      <tr><td><strong>Violife:</strong> Greek White (фета, 3 кг) + Vioblock (5 кг)</td><td>Violife Greek White + Vioblock</td><td>8 кг</td><td class="num">~84 €</td></tr>
+
+      <tr class="cat-row"><td colspan="4">Рослинне молоко, вершки та веган-сметана</td></tr>
+      <tr><td><strong>Соєве молоко (60 л)</strong> + <strong>Вівсяне Barista (40 л)</strong></td><td>Alpro / VLY / Oatly / Eigenmarke 1 L (10–12 шт./кор.)</td><td>100 л</td><td class="num">~156 €</td></tr>
+      <tr><td><strong>Вівсяні вершки (7 л)</strong> + <strong>Веган-сметана (1 кг)</strong> + <strong>Кокосове молоко (9 л)</strong></td><td>Naarmann Kochcreme Hafer 1 kg, Dr. Oetker Crème VEGA, Kokosmilch</td><td>17 л/кг</td><td class="num">~52 €</td></tr>
+
+      <tr class="cat-row"><td colspan="4">Свіжі овочі, зелень та заморожені ягоди (везуть безкоштовно до дверей)</td></tr>
+      <tr><td><strong>Картопля (44 кг)</strong> + <strong>Морква (20 кг)</strong> + <strong>Буряк (15 кг)</strong></td><td>Speisekartoffeln (Sack), Möhren, Rote Bete</td><td>79 кг</td><td class="num">~103 €</td></tr>
+      <tr><td><strong>Капуста білокачанна (12 кг)</strong> + <strong>Цвітна капуста (15 кг)</strong> + <strong>Цибуля (16 кг)</strong> + <strong>Часник (2 кг)</strong> + <strong>Зелень</strong></td><td>Weißkohl, Blumenkohl, Speisezwiebeln, Knoblauch, Petersilie, Dill, Lauchzwiebeln</td><td>45 кг + зелень</td><td class="num">~103 €</td></tr>
+      <tr><td><strong>Заморожені ягоди (11 кг)</strong> + <strong>Мікс лісових грибів TK (10,5 кг)</strong></td><td>TK Beerenmischung / Himbeeren, TK Waldpilzmischung (2,5 kg Beutel)</td><td>21,5 кг</td><td class="num">~118 €</td></tr>
+
+      <tr class="cat-row"><td colspan="4">Крупи, бобові, паста, консерви, олії та розхідники</td></tr>
+      <tr><td><strong>Крупи та паста:</strong> Гречка (10 кг), Червона сочевиця (10 кг), Рис (13 кг), Паста (11 кг), Вівсянка (14 кг)</td><td>Мішки по 5 кг (Buchweizen, Rote Linsen, Jasminreis, Pasta, Haferflocken)</td><td>58 кг</td><td class="num">~144 €</td></tr>
+      <tr><td><strong>Насіння чіа (10 кг)</strong> + <strong>Кава в зернах (4 кг)</strong> + <strong>Сироп агави/цукор (4 кг)</strong></td><td>Chiasamen, Espresso ganze Bohne 1 kg, Agavendicksaft</td><td>18 кг</td><td class="num">~140 €</td></tr>
+      <tr><td><strong>Квасоля консервована (HoReCa)</strong></td><td>Kidneybohnen / Weiße Bohnen (2,5 kg Dose)</td><td>22 банки</td><td class="num">~88 €</td></tr>
+      <tr><td><strong>Хумус (10 кг)</strong> + <strong>Веганський майонез (3,5 кг)</strong> + <strong>Оливки без кісточок (3 б.)</strong></td><td>Hummus Natur 1 kg Dose <em>(передзамовлення!)</em>, Vegane Salatmayonnaise, Oliven</td><td>набір</td><td class="num">~82 €</td></tr>
+      <tr><td><strong>База під випічку:</strong> набір на веган-Кіш (День 4, ~17 кг торту) + база на банановий хліб (борошно 6,5 кг, цукор 2 кг, розпушувач, кориця)</td><td>Weizenmehl, Zucker, Kichererbsenmehl, Backpulver, Gewürze</td><td>2 набори</td><td class="num">~110 €</td></tr>
+      <tr><td><strong>Олії, соуси, спеції та розхідники:</strong> Соняшникова олія (8 л), Оливкова nativ extra (2,5 л), Томатна паста (5 кг), Соєвий соус (5 л), Бульйон, Спеції, Чай, Пергамент (3 рул. + 3 пач.), плівка, пакети 120 л</td><td>Каністри 5–10 л та гастро-розхідники</td><td>набір</td><td class="num">~164 €</td></tr>
+
+      <tr class="nonveg-cat"><td colspan="4">Весь не-веганський чек (також входить у доставку CHEFS CULINAR)</td></tr>
+      <tr><td><strong>Яйця свіжі (6 лотків по 30 шт. = 180 шт.)</strong> — без яєць на сніданок</td><td>Frische Eier (124 шт. у чізкейк + 51 шт. у вечері)</td><td>180 шт.</td><td class="num">~47 €</td></tr>
+      <tr><td><strong>Вершкове масло</strong> (2 кг) + <strong>Сметана (1,5 кг)</strong> + <strong>Майонез класичний (2,8 кг)</strong></td><td>Deutsche Markenbutter, Schmand, Salatmayonnaise</td><td>6,3 кг</td><td class="num">~31 €</td></tr>
+      <tr><td><strong>Чізкейк із лохиною (80% / День 2):</strong> Magerquark (16 кг) + Ванільний пудинг (32 пач.) + Лохина TK/свіжа (5 кг) + цукор</td><td>Magerquark 0,2% 5 kg Eimer <em>(передзамовлення!)</em> + Dr. Oetker Vanille-Puddingpulver + Heidelbeeren</td><td>набір</td><td class="num">~110 €</td></tr>
+      <tr><td><strong>Хачапурі по-мегрельськи (80% / День 5):</strong> Сир Моцарела/Сулугуні (5 кг) + Фета/Hirtenkäse (2,5 кг) + Борошно (5,5 кг) + дріжджі</td><td>Mozzarella / Hirtenkäse + Weizenmehl + Trockenhefe</td><td>набір</td><td class="num">~73 €</td></tr>
+      <tr><td><strong>Риба та м'ясо на вечері:</strong> Оселедець (2,5 кг, День 3), Крабові палички (1,6 кг) + кукурудза (День 1), Фарш/тріска (2,5 кг) + Пармезан (0,4 кг, День 6)</td><td>Matjesfilets, TK Surimi, Rinderhackfleisch / TK Kabeljau, Parmesan</td><td>набір</td><td class="num">~80 €</td></tr>
+
+      <tr class="subtotal-row">
+        <td colspan="3">РАЗОМ CHEFS CULINAR (орієнтовно Brutto • Доставка безкоштовна)</td>
+        <td class="num">~2 254 €</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <!-- 2. METRO -->
+    <h3 style="margin: 22px 0 8px; font-size: 15.5px; color: #16181b;">2. Легка поїздка — Metro (тільки свіжий хліб, свіжі фрукти та волоські горіхи)</h3>
+    <table>
+      <thead>
+      <tr>
+        <th>Категорія / Продукти</th>
+        <th>Чому беремо в Metro (або в пекарні/супермаркеті)</th>
+        <th class="num">Орієнтовна сума (€)</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td><strong>Свіжий хліб:</strong> Чорний зерновий хліб (17,5 кг / ~22 бух.) + Тостовий хліб (30 пачок)</td><td>У CHEFS CULINAR хліб переважно заморожений (TK); у Metro свіжа випічка і краща ціна</td><td class="num">~97 €</td></tr>
+      <tr><td><strong>Свіжі фрукти:</strong> Банани (29 кг), Яблука (18 кг), Мандарини (14 кг)</td><td>Важливо власноруч вибрати максимально стиглі банани для бананового хліба й сніданків</td><td class="num">~107 €</td></tr>
+      <tr><td><strong>Волоський горіх (грецький горіх)</strong> — 4,5 кг</td><td>3,0 кг у чіа-пудинг + 1,5 кг у банановий хліб (вигідніше в Metro у пакетах по 1 кг)</td><td class="num">~47 €</td></tr>
+      <tr class="subtotal-row">
+        <td colspan="2">РАЗОМ Metro (орієнтовно)</td>
+        <td class="num">~251 €</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <!-- 3. MIX MARKT / ASIA MARKT -->
+    <h3 style="margin: 22px 0 8px; font-size: 15.5px; color: #92400e;">3. Точкові спецпозиції — Mix Markt та Asia Markt</h3>
+    <table>
+      <thead>
+      <tr>
+        <th>Продукт</th>
+        <th>Кількість</th>
+        <th>Де купуємо (чому не в CHEFS CULINAR)</th>
+        <th class="num">Оцінка (€)</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td><strong>Вареники з картоплею заморожені (веган)</strong></td><td>4,5 кг</td><td><strong>Mix Markt</strong> — у CHEFS CULINAR є лише пельмені/гьодза/самоси, пісних вареників із картоплею немає (День 5, 20%)</td><td class="num">~22 €</td></tr>
+      <tr><td><strong>Манго-пюре (100% Alphonso)</strong></td><td>3,5 кг</td><td><strong>Asia Markt</strong> — консервоване пюре у банках по 850 г коштує у 2–3 рази дешевше, ніж кондитерське пюре в CHEFS CULINAR</td><td class="num">~18 €</td></tr>
+      <tr><td><strong>Кунжутна олія (Sesamöl, 500 мл)</strong> + <strong>Листи норі (3 пач.)</strong></td><td>набір</td><td><strong>Asia Markt</strong> — для Бібімбапу (День 2) та веганської «Шуби» (День 3)</td><td class="num">~16 €</td></tr>
+      <tr><td><strong>Чорна сіль Кала Намак (0,5 кг)</strong> + <strong>Приправа «Тофу Умамі» (0,5 кг)</strong></td><td>набір</td><td><strong>Asia Markt / Bio-магазин / Онлайн</strong> (умамі за потреби замінюється на харчові дріжджі Hefeflocken)</td><td class="num">~23 €</td></tr>
+      <tr class="subtotal-row">
+        <td colspan="3">РАЗОМ Mix Markt / Asia Markt (орієнтовно)</td>
+        <td class="num">~79 €</td>
+      </tr>
+      </tbody>
+    </table>
+    <p class="footnote">*Сума всіх трьох кошиків (~2 254 € CHEFS CULINAR з безкоштовною доставкою + ~251 € Metro + ~79 € спецмагазини = ~2 584 €) точно відповідає плановому бюджету на 67 осіб (~2 539 ккал/день зі сніданку та вечері). Усі ціни є орієнтовними для німецького опту.</p>
+  </div>
+</div>
+
+<script>
+  function toggleAll(open) {
+    document.querySelectorAll('details.meal').forEach(el => {
+      el.open = open;
+    });
+  }
+</script>
 </body>
 </html>
